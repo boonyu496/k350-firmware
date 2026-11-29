@@ -1,5 +1,19 @@
 [
   {
+    "ver": "2.0.8",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350/firmware/k350_follow_2.0.8.bin",
+    "sha256": "10de2587e82725808acc4f854f73e98d66a71c57c2b0aabc37e0b1bee18e5ae4",
+    "sig": "1746f593b42d7ed978cf58e583c0df28adff37a141ae889520d8e746b3dcd106443a168b37e243999cb3027fd5ed0caaa139336841316c806d5dbaaa56813384",
+    "size": 1398992,
+    "date": "2026-11-29",
+    "notes": "通电后收到有效定位和航向会自动进入循线，每次通电只启动一次。首页可以保存家里的 Wi-Fi，并复制 MQTT 连接信息。",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@b97e6ecb6bc67892145a64c6b31a5bc8e7ba37fb/firmware/k350_follow_2.0.8.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@b97e6ecb6bc67892145a64c6b31a5bc8e7ba37fb/firmware/k350_follow_2.0.8.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@b97e6ecb6bc67892145a64c6b31a5bc8e7ba37fb/firmware/k350_follow_2.0.8.bin"
+    ]
+  },
+  {
     "ver": "2.0.7",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350/firmware/k350_follow_2.0.7.bin",
     "sha256": "43f69aa66c6f997e50bf1b4bf86c41a0edcb1f811dcb51c2feb1f8e0a04d2ef0",
