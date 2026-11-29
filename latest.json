@@ -1,0 +1,14 @@
+{
+  "ver": "2.0.0",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350/firmware/k350_follow_2.0.0.bin",
+  "sha256": "a0e1dde251a6b4152b3d68e58ad66e9d8e793c67495e6c0fd74150797c80ca3c",
+  "sig": "d5445fe53c32ae9d7229d7819dba1e36a987bd265e56cf6b10550ee2f137965f86d800410497e574080f913a2bc4f525360efb078c339451b54f886ccc845294",
+  "size": 1383216,
+  "date": "2026-11-28",
+  "notes": "整合 UWB 跟随、三路 ToF 避障、循线、路径录制回放与 K350 底盘控制。",
+  "mirrors": [
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@6294828236214809af50fcfc87fb089f83ab00c2/firmware/k350_follow_2.0.0.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@6294828236214809af50fcfc87fb089f83ab00c2/firmware/k350_follow_2.0.0.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@6294828236214809af50fcfc87fb089f83ab00c2/firmware/k350_follow_2.0.0.bin"
+  ]
+}
