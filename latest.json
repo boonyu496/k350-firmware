@@ -1,14 +1,14 @@
 {
-  "ver": "2.0.5",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350/firmware/k350_follow_2.0.5.bin",
-  "sha256": "7a89e0f5aa4aab0fb7cb348f626a186ad1a73f9877e274592f498be9d178e2b6",
-  "sig": "0603ce5c5a1bbbf38abc53dd8c126201dc2f7fd7ee4f9f136c186abde174cd434be05bc23101c66e9fec29135e1640fef0f9c01cd3b36d400cf44f2ad5552226",
-  "size": 1384496,
+  "ver": "2.0.6",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350/firmware/k350_follow_2.0.6.bin",
+  "sha256": "39f73855458ffc065af5df3a8cd798de9a1bdb05c66bae529d4e8b83180fd698",
+  "sig": "ef8103faf5cf261dca9c1c989c5f89825d29bc1d0e89a4c2b8d12ea05251e94e1ec93df1a6ca7e78682ffddec2fb6e0cb1eed0b6e0951a9b8fb0e893ebe0f476",
+  "size": 1384544,
   "date": "2026-11-29",
-  "notes": "显示或复制远程密钥需验证管理密码。跟随距离、速度与转向可在维护页调整，改进履带起步、换向和绕障，使用霍尔轮速限速。",
+  "notes": "维护页直达 Follow K350 云端日志，启用受阻时显示原因并记录拒绝事件。配套电脑采集器补齐速度、ToF 拦停通道和启动诊断，手动与故障状态逐帧归档。",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@d1f93e4511f1ca349b6e2aa0d51088ebbf93c29e/firmware/k350_follow_2.0.5.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@d1f93e4511f1ca349b6e2aa0d51088ebbf93c29e/firmware/k350_follow_2.0.5.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@d1f93e4511f1ca349b6e2aa0d51088ebbf93c29e/firmware/k350_follow_2.0.5.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@033d1d4871f5b51fa33d1f28d06d586cf5ae8f62/firmware/k350_follow_2.0.6.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@033d1d4871f5b51fa33d1f28d06d586cf5ae8f62/firmware/k350_follow_2.0.6.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@033d1d4871f5b51fa33d1f28d06d586cf5ae8f62/firmware/k350_follow_2.0.6.bin"
   ]
 }
