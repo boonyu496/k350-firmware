@@ -1,14 +1,14 @@
 {
-  "ver": "2.0.6",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350/firmware/k350_follow_2.0.6.bin",
-  "sha256": "39f73855458ffc065af5df3a8cd798de9a1bdb05c66bae529d4e8b83180fd698",
-  "sig": "ef8103faf5cf261dca9c1c989c5f89825d29bc1d0e89a4c2b8d12ea05251e94e1ec93df1a6ca7e78682ffddec2fb6e0cb1eed0b6e0951a9b8fb0e893ebe0f476",
-  "size": 1384544,
+  "ver": "2.0.7",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350/firmware/k350_follow_2.0.7.bin",
+  "sha256": "43f69aa66c6f997e50bf1b4bf86c41a0edcb1f811dcb51c2feb1f8e0a04d2ef0",
+  "sig": "be3fc83dd7f18afd59f4e0e886b777569775bcc1d475b2fe0d376b8975ad407cd01ae1814d92dea0cff3084459d48c602deb6527c9292c80c3d8f2400b20f52e",
+  "size": 1385376,
   "date": "2026-11-29",
-  "notes": "维护页直达 Follow K350 云端日志，启用受阻时显示原因并记录拒绝事件。配套电脑采集器补齐速度、ToF 拦停通道和启动诊断，手动与故障状态逐帧归档。",
+  "notes": "自动回传 20 Hz 精细行驶样本，电脑持久保存后确认，可补传车内仍保留的记录。配套采集工具从云端生成带图的拦停和跑偏复盘报告。",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@033d1d4871f5b51fa33d1f28d06d586cf5ae8f62/firmware/k350_follow_2.0.6.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@033d1d4871f5b51fa33d1f28d06d586cf5ae8f62/firmware/k350_follow_2.0.6.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@033d1d4871f5b51fa33d1f28d06d586cf5ae8f62/firmware/k350_follow_2.0.6.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@996009f2d803601d0ab95d9679bd8c8947ae1379/firmware/k350_follow_2.0.7.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@996009f2d803601d0ab95d9679bd8c8947ae1379/firmware/k350_follow_2.0.7.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@996009f2d803601d0ab95d9679bd8c8947ae1379/firmware/k350_follow_2.0.7.bin"
   ]
 }
