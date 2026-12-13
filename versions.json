@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.43",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.43.bin",
+    "sha256": "63362f54a8c1330e7f251d591665c7dcdd6210df4b2f890aa90b57e74cf5d479",
+    "sig": "519420c7515a3826110170591938fe5eeb408df6068b9e57d2f787495af518a45b0cf56179a2f88cf0f819b73c7ee4a9621a7a9e0704057e4267c3a85fc7c639",
+    "size": 1905264,
+    "date": "2026-12-13",
+    "notes": "雷达版优化窄道居中、单侧绕障、开阔地跟随速度与转弯，并改进 UWB 轨迹去噪和开机循线停车记录。升级后请在受控场地低速验证。",
+    "target": "K350LD",
+    "build_id": "f52f37f16bda",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@a7e446263a7c3db7a6992e3eba8fc08cff87bbf1/firmware/k350_lidar_2.0.43.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@a7e446263a7c3db7a6992e3eba8fc08cff87bbf1/firmware/k350_lidar_2.0.43.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@a7e446263a7c3db7a6992e3eba8fc08cff87bbf1/firmware/k350_lidar_2.0.43.bin"
+    ]
+  },
+  {
     "ver": "2.0.41",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.41.bin",
     "sha256": "6ddc1d961abc0343c7e8968e7f1066cd90f90abce090be59dfc0a035e4c3238c",
