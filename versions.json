@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.41",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.41.bin",
+    "sha256": "6ddc1d961abc0343c7e8968e7f1066cd90f90abce090be59dfc0a035e4c3238c",
+    "sig": "d26f75320f93847ac042e0ab3b5c6e3404b64f635387864df2c531cd44a610f29485796b698ef3860410a8a2a68829e7d4d33d3093a978be6960f645f6e04f47",
+    "size": 1898672,
+    "date": "2026-12-13",
+    "notes": "雷达版新增独立在线更新源。车载网页分别显示 Wi-Fi 连接、更新清单和下载错误，MQTT 控制台自动识别雷达版和普通版。保留 2.0.40 的循线修复。",
+    "target": "K350LD",
+    "build_id": "2f8dcbf1b9a9",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@b1190e9edad38bb3722d19f3e8a58dc209e995f3/firmware/k350_lidar_2.0.41.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@b1190e9edad38bb3722d19f3e8a58dc209e995f3/firmware/k350_lidar_2.0.41.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@b1190e9edad38bb3722d19f3e8a58dc209e995f3/firmware/k350_lidar_2.0.41.bin"
+    ]
+  },
+  {
     "ver": "2.0.40",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.40.bin",
     "sha256": "4e82ede6dcfab5196494e8d645b60c29f951fbbabbbb1d3059454af23d9f7660",

@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.40",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.40.bin",
-  "sha256": "4e82ede6dcfab5196494e8d645b60c29f951fbbabbbb1d3059454af23d9f7660",
-  "sig": "91505fc73f90ce3ff250b48f17191a401eb0ceefbd3a984f28a71d25843e02098fa9a69942bcc8657eda8872527dce34b4f7bef761656e0c20a45efc0b4463b6",
-  "size": 1896448,
+  "ver": "2.0.41",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.41.bin",
+  "sha256": "6ddc1d961abc0343c7e8968e7f1066cd90f90abce090be59dfc0a035e4c3238c",
+  "sig": "d26f75320f93847ac042e0ab3b5c6e3404b64f635387864df2c531cd44a610f29485796b698ef3860410a8a2a68829e7d4d33d3093a978be6960f645f6e04f47",
+  "size": 1898672,
   "date": "2026-12-13",
-  "notes": "雷达版循线修复，调整起步限距和轨迹恢复。此版车载网页尚未配置在线更新源，请使用整合版 MQTT 控制台检查下一版。",
+  "notes": "雷达版新增独立在线更新源。车载网页分别显示 Wi-Fi 连接、更新清单和下载错误，MQTT 控制台自动识别雷达版和普通版。保留 2.0.40 的循线修复。",
   "target": "K350LD",
-  "build_id": "46857644a736",
+  "build_id": "2f8dcbf1b9a9",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@7cd399139a539514057239724603f8c896f8af8f/firmware/k350_lidar_2.0.40.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@7cd399139a539514057239724603f8c896f8af8f/firmware/k350_lidar_2.0.40.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@7cd399139a539514057239724603f8c896f8af8f/firmware/k350_lidar_2.0.40.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@b1190e9edad38bb3722d19f3e8a58dc209e995f3/firmware/k350_lidar_2.0.41.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@b1190e9edad38bb3722d19f3e8a58dc209e995f3/firmware/k350_lidar_2.0.41.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@b1190e9edad38bb3722d19f3e8a58dc209e995f3/firmware/k350_lidar_2.0.41.bin"
   ]
 }
