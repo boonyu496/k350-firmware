@@ -1,0 +1,18 @@
+[
+  {
+    "ver": "2.0.40",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.40.bin",
+    "sha256": "4e82ede6dcfab5196494e8d645b60c29f951fbbabbbb1d3059454af23d9f7660",
+    "sig": "91505fc73f90ce3ff250b48f17191a401eb0ceefbd3a984f28a71d25843e02098fa9a69942bcc8657eda8872527dce34b4f7bef761656e0c20a45efc0b4463b6",
+    "size": 1896448,
+    "date": "2026-12-13",
+    "notes": "雷达版循线修复，调整起步限距和轨迹恢复。此版车载网页尚未配置在线更新源，请使用整合版 MQTT 控制台检查下一版。",
+    "target": "K350LD",
+    "build_id": "46857644a736",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@7cd399139a539514057239724603f8c896f8af8f/firmware/k350_lidar_2.0.40.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@7cd399139a539514057239724603f8c896f8af8f/firmware/k350_lidar_2.0.40.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@7cd399139a539514057239724603f8c896f8af8f/firmware/k350_lidar_2.0.40.bin"
+    ]
+  }
+]
