@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.43",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.43.bin",
-  "sha256": "63362f54a8c1330e7f251d591665c7dcdd6210df4b2f890aa90b57e74cf5d479",
-  "sig": "519420c7515a3826110170591938fe5eeb408df6068b9e57d2f787495af518a45b0cf56179a2f88cf0f819b73c7ee4a9621a7a9e0704057e4267c3a85fc7c639",
-  "size": 1905264,
-  "date": "2026-12-13",
-  "notes": "雷达版优化窄道居中、单侧绕障、开阔地跟随速度与转弯，并改进 UWB 轨迹去噪和开机循线停车记录。升级后请在受控场地低速验证。",
+  "ver": "2.0.45",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.45.bin",
+  "sha256": "156d167c3d01fa7349caead32fe30e8f1883dac14fea1a518f1d2b4c6bfdc520",
+  "sig": "2122888df9b50495353af0d93c7a6938912db1404f50901840ffc962b5cf4c97b694530541eae220a3d6f27a54eaa438a5b4d9d6c397ad4283ea8c046c365df6",
+  "size": 1909504,
+  "date": "2026-12-14",
+  "notes": "优化单侧障碍绕行和开阔地带的跟随速度。改进窄通道居中、转弯、开机循线和轨迹平滑，保留近障停车保护。",
   "target": "K350LD",
-  "build_id": "f52f37f16bda",
+  "build_id": "d95faa3d4192",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@a7e446263a7c3db7a6992e3eba8fc08cff87bbf1/firmware/k350_lidar_2.0.43.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@a7e446263a7c3db7a6992e3eba8fc08cff87bbf1/firmware/k350_lidar_2.0.43.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@a7e446263a7c3db7a6992e3eba8fc08cff87bbf1/firmware/k350_lidar_2.0.43.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@eb54469ec22df671c4c90379a4fbf05b6aeaddf9/firmware/k350_lidar_2.0.45.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@eb54469ec22df671c4c90379a4fbf05b6aeaddf9/firmware/k350_lidar_2.0.45.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@eb54469ec22df671c4c90379a4fbf05b6aeaddf9/firmware/k350_lidar_2.0.45.bin"
   ]
 }
