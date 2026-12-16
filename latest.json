@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.58",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.58.bin",
-  "sha256": "bdf2e2786c008c610466790c8e7167472b3516fad9b79ebe916017c92671883e",
-  "sig": "5f4b22f48d9361823b4b8613c1f8f123bd3f9d38bc5748042b09072b1bbe7d9db127d0f413af618bbf63aa95701d203400952a505dc628a147f5382063da0184",
-  "size": 1943264,
+  "ver": "2.0.59",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.59.bin",
+  "sha256": "e2eef7a9ff0cee22e9ad09d055a6d615c2fb9d41d480be5d3ca19380145a87be",
+  "sig": "3e651b43780ff0ae2b669264af2ad8fca7585c8befc4f15e60bd979a99aaf09c219258b56580a5ebbfce9698bc93d4697eb03f53f141f2d1d22fd80d25c0c70c",
+  "size": 1945984,
   "date": "2026-12-16",
-  "notes": "过道左弯提前跟线，错位门柱间保持直行，改善低速贴边反复停车，修复出口超时和卡角时受控直退无法启动。",
+  "notes": "改善左右转入过道的预对准、单段缺测纠偏及起步差速，修正受控直退回中误报，保留物理避障和爬行保护。直角弯仍需实车复测。",
   "target": "K350LD",
-  "build_id": "43da1c1a4e04",
+  "build_id": "b8a65fb5633b",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@3455c7275c898da2b3a0453fc07af1b85c463147/firmware/k350_lidar_2.0.58.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@3455c7275c898da2b3a0453fc07af1b85c463147/firmware/k350_lidar_2.0.58.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@3455c7275c898da2b3a0453fc07af1b85c463147/firmware/k350_lidar_2.0.58.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@8ab0c01e30e588b73200b423a767ee6e3ed0ec3c/firmware/k350_lidar_2.0.59.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@8ab0c01e30e588b73200b423a767ee6e3ed0ec3c/firmware/k350_lidar_2.0.59.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@8ab0c01e30e588b73200b423a767ee6e3ed0ec3c/firmware/k350_lidar_2.0.59.bin"
   ]
 }
