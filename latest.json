@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.57",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.57.bin",
-  "sha256": "92bbf93fdd76afd8b86a5b26a61dd46e8715a98d1b6401bbb17baef88d535978",
-  "sig": "5e7e3869bbfce888124030822c69eac06bbdfc54803280803d738e8884b3cd848c10f6d9d1a8393f00aeaae64fbf490727e73465d0be1db3c503aaa5dc7941f2",
-  "size": 1941648,
+  "ver": "2.0.58",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.58.bin",
+  "sha256": "bdf2e2786c008c610466790c8e7167472b3516fad9b79ebe916017c92671883e",
+  "sig": "5f4b22f48d9361823b4b8613c1f8f123bd3f9d38bc5748042b09072b1bbe7d9db127d0f413af618bbf63aa95701d203400952a505dc628a147f5382063da0184",
+  "size": 1943264,
   "date": "2026-12-16",
-  "notes": "优化跟随转弯、窄门贴边和单侧障碍绕行，减少低速反复停车，改善受阻后直退起步。",
+  "notes": "过道左弯提前跟线，错位门柱间保持直行，改善低速贴边反复停车，修复出口超时和卡角时受控直退无法启动。",
   "target": "K350LD",
-  "build_id": "0754ec25e345",
+  "build_id": "43da1c1a4e04",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@2a33e7a91ac14dacfafae5a119469c35416e7dfb/firmware/k350_lidar_2.0.57.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@2a33e7a91ac14dacfafae5a119469c35416e7dfb/firmware/k350_lidar_2.0.57.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@2a33e7a91ac14dacfafae5a119469c35416e7dfb/firmware/k350_lidar_2.0.57.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@3455c7275c898da2b3a0453fc07af1b85c463147/firmware/k350_lidar_2.0.58.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@3455c7275c898da2b3a0453fc07af1b85c463147/firmware/k350_lidar_2.0.58.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@3455c7275c898da2b3a0453fc07af1b85c463147/firmware/k350_lidar_2.0.58.bin"
   ]
 }
