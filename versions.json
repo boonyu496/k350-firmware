@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.60",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.60.bin",
+    "sha256": "79a8787d8720a37f5d5ba64b581b7cd82b5d69c58411dad550035d6442dd3aa7",
+    "sig": "20c4478d9602fae0e29ee066373b1e3d2ad150fc7ea62dbf13130aa05fdc10c7455e247b34b4f781832798a274e9929bbf06042adb31e0b6c3ec4567ddeb293c",
+    "size": 1950096,
+    "date": "2026-12-16",
+    "notes": "改善左右转入过道时的反向偏转和门口差速，按实测门框提前对准，优化近障起步与受控直退。请在受控场地复测。",
+    "target": "K350LD",
+    "build_id": "d7806fd68468",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@0588a70ea28bbc8734441697bdeb58e32e2c6d13/firmware/k350_lidar_2.0.60.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@0588a70ea28bbc8734441697bdeb58e32e2c6d13/firmware/k350_lidar_2.0.60.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@0588a70ea28bbc8734441697bdeb58e32e2c6d13/firmware/k350_lidar_2.0.60.bin"
+    ]
+  },
+  {
     "ver": "2.0.59",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.59.bin",
     "sha256": "e2eef7a9ff0cee22e9ad09d055a6d615c2fb9d41d480be5d3ca19380145a87be",
