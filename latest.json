@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.64",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.64.bin",
-  "sha256": "74c95d84eda3d57ef6a38d72993e5c003e4191aa6344a4d573b89f15edf9b652",
-  "sig": "fc1618ecb9136a0f03b922af431402ab293b746213e471fa8b8f495c80295cb51acbe353d9255fdd6e267466a8538813c7df96960288476045206f06989e6788",
-  "size": 1960736,
+  "ver": "2.0.65",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.65.bin",
+  "sha256": "9a976ef5fb349ef4f0eaabc56a51e185df881c47e3e83069776827ec00252d4a",
+  "sig": "20275a058ec13f3ba785abe5e969352dbafbff3056d4904d8f6bd54421d4333af271018353a6acea70105addeea8186f06d800df31701fdfc8c6f7fef8cb0e1a",
+  "size": 1960896,
   "date": "2026-12-17",
-  "notes": "修复 ToF I2C 总线超时退避、任务停滞与事件分段诊断；预计算事件环增量 CRC32 并统计每拍耗时；收紧低位 ToF 无实测限速 35 cm/s 与坡道防顶推保护。上车前请先排查 ToF 线束与供电。",
+  "notes": "ToF 独立记录 SDA/SCL 电平，验证时钟和总线释放，修复全离线重复探测及扫描摘要越界。请停车升级，先核对三路在线与测量状态。",
   "target": "K350LD",
-  "build_id": "f03cc2e2a5d1",
+  "build_id": "256157576817",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@62fa05ddde3a889103a4c54cc6348699608e2431/firmware/k350_lidar_2.0.64.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@62fa05ddde3a889103a4c54cc6348699608e2431/firmware/k350_lidar_2.0.64.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@62fa05ddde3a889103a4c54cc6348699608e2431/firmware/k350_lidar_2.0.64.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@d5b399d03b922eed376380fc09ff1f6162fc3b6f/firmware/k350_lidar_2.0.65.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@d5b399d03b922eed376380fc09ff1f6162fc3b6f/firmware/k350_lidar_2.0.65.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@d5b399d03b922eed376380fc09ff1f6162fc3b6f/firmware/k350_lidar_2.0.65.bin"
   ]
 }
