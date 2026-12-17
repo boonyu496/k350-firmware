@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.67",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.67.bin",
+    "sha256": "a9131a5ce77c3c11f73bef083f17c2319d6e8392614051640fe446ff1735e21e",
+    "sig": "bbc6fb3dfae121b21acf42a2a1f31f4b62543a2353a53c8841edfa5cb262ccfca8dfdc1f056e404c0071304f71da31aa3d53d19ff88e9698f6f274982fd16ab7",
+    "size": 1970272,
+    "date": "2026-12-17",
+    "notes": "修复 ToF 关断引脚保持异常时的恢复，增加中路关断复读与 GPIO8 电压诊断。请停车升级，先核对三路在线和持续测距。",
+    "target": "K350LD",
+    "build_id": "0bf78a8f220e",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@28036ccd711bd614563ca9f74625ef83fa7d89d4/firmware/k350_lidar_2.0.67.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@28036ccd711bd614563ca9f74625ef83fa7d89d4/firmware/k350_lidar_2.0.67.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@28036ccd711bd614563ca9f74625ef83fa7d89d4/firmware/k350_lidar_2.0.67.bin"
+    ]
+  },
+  {
     "ver": "2.0.66",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.66.bin",
     "sha256": "a6fcb1e9008cacd2c18bdcbffe15feb657d9fd3fc58c5e3a4913ee48976f6a4a",
