@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.62",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.62.bin",
-  "sha256": "8f912b5ddd3993d9ffc6213f53d8189afda9362dde4d2be04eadcddca60797e0",
-  "sig": "66c62702a31f070eafe16b0c582bf73ef1c5bf2801413d68b1511f5df593a991c8ae9379763e49f100622d88656b53016acd5751e77b48a167f5c1439855a4f0",
-  "size": 1953344,
-  "date": "2026-12-16",
-  "notes": "修复短时雷达积压触发扫描不足，优化门柱旁的转向选择、弯道差速与绕障准备计时。请在受控场地复测。",
+  "ver": "2.0.64",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.64.bin",
+  "sha256": "74c95d84eda3d57ef6a38d72993e5c003e4191aa6344a4d573b89f15edf9b652",
+  "sig": "fc1618ecb9136a0f03b922af431402ab293b746213e471fa8b8f495c80295cb51acbe353d9255fdd6e267466a8538813c7df96960288476045206f06989e6788",
+  "size": 1960736,
+  "date": "2026-12-17",
+  "notes": "修复 ToF I2C 总线超时退避、任务停滞与事件分段诊断；预计算事件环增量 CRC32 并统计每拍耗时；收紧低位 ToF 无实测限速 35 cm/s 与坡道防顶推保护。上车前请先排查 ToF 线束与供电。",
   "target": "K350LD",
-  "build_id": "12a0b2408048",
+  "build_id": "f03cc2e2a5d1",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@23f3a09df23d4e5c396f75ef419d340bb9183dc2/firmware/k350_lidar_2.0.62.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@23f3a09df23d4e5c396f75ef419d340bb9183dc2/firmware/k350_lidar_2.0.62.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@23f3a09df23d4e5c396f75ef419d340bb9183dc2/firmware/k350_lidar_2.0.62.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@62fa05ddde3a889103a4c54cc6348699608e2431/firmware/k350_lidar_2.0.64.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@62fa05ddde3a889103a4c54cc6348699608e2431/firmware/k350_lidar_2.0.64.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@62fa05ddde3a889103a4c54cc6348699608e2431/firmware/k350_lidar_2.0.64.bin"
   ]
 }
