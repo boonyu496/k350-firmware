@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.68",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.68.bin",
+    "sha256": "b2f6d2a1c5ddb410eab79fbe26ddbf6c824e2f2c1e04c13727f7a8d898ab75fc",
+    "sig": "045c05bad479e555b9c596c15b53945f7619e54854b5f1700fd3aafd55a23267897a472477dd5c265cce382b34a0ee411a18c300b88a423c6d78bdce15fecff2",
+    "size": 1962720,
+    "date": "2026-12-17",
+    "notes": "雷达版须换两根线。停车升级，等固件确认后完全断电。ToF 共用 SDA 从 GPIO8 移到 GPIO39，中路 XSHUT 从 GPIO2 移到 GPIO41。旧脚留空，SCL 仍接 GPIO16。先静止检查三路在线和持续测距。",
+    "target": "K350LD",
+    "build_id": "a1d716be49ac",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@ccf913ae82981864dfb24067e2add959a825e2d6/firmware/k350_lidar_2.0.68.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@ccf913ae82981864dfb24067e2add959a825e2d6/firmware/k350_lidar_2.0.68.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@ccf913ae82981864dfb24067e2add959a825e2d6/firmware/k350_lidar_2.0.68.bin"
+    ]
+  },
+  {
     "ver": "2.0.67",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.67.bin",
     "sha256": "a9131a5ce77c3c11f73bef083f17c2319d6e8392614051640fe446ff1735e21e",
