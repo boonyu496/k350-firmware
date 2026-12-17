@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.65",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.65.bin",
-  "sha256": "9a976ef5fb349ef4f0eaabc56a51e185df881c47e3e83069776827ec00252d4a",
-  "sig": "20275a058ec13f3ba785abe5e969352dbafbff3056d4904d8f6bd54421d4333af271018353a6acea70105addeea8186f06d800df31701fdfc8c6f7fef8cb0e1a",
-  "size": 1960896,
+  "ver": "2.0.66",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.66.bin",
+  "sha256": "a6fcb1e9008cacd2c18bdcbffe15feb657d9fd3fc58c5e3a4913ee48976f6a4a",
+  "sig": "292413ec0f83f2c3046860f4a6273a68f9cdbe1d76d3e82ed9e38cac94d34164bdc31108d357bd6611a2434ca8c02f603f5ea37f6c6295c48d11726891b6b062",
+  "size": 1962080,
   "date": "2026-12-17",
-  "notes": "ToF 独立记录 SDA/SCL 电平，验证时钟和总线释放，修复全离线重复探测及扫描摘要越界。请停车升级，先核对三路在线与测量状态。",
+  "notes": "ToF 核实恢复时钟和 STOP，SDA 释放后提前复检，新增引脚配置与 XSHUT 关断电平诊断。请停车升级，确认三路在线并持续测距。",
   "target": "K350LD",
-  "build_id": "256157576817",
+  "build_id": "da70493518eb",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@d5b399d03b922eed376380fc09ff1f6162fc3b6f/firmware/k350_lidar_2.0.65.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@d5b399d03b922eed376380fc09ff1f6162fc3b6f/firmware/k350_lidar_2.0.65.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@d5b399d03b922eed376380fc09ff1f6162fc3b6f/firmware/k350_lidar_2.0.65.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@a664db8fafa147de12ffafb9d94559d7714fb407/firmware/k350_lidar_2.0.66.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@a664db8fafa147de12ffafb9d94559d7714fb407/firmware/k350_lidar_2.0.66.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@a664db8fafa147de12ffafb9d94559d7714fb407/firmware/k350_lidar_2.0.66.bin"
   ]
 }
