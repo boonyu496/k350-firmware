@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.81",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.81.bin",
+    "sha256": "ba8c1582b18e4c5fd92bcfea029b8cece217d7d04db1c4c9f48e721d2da58513",
+    "sig": "0dc2b991c174c09c42dd2d450f02a7269bab0f37b4b64bc3b864f3ea7ea35f48bfacbaddf4e8fbcc57ebd6d5afb46e4302cd5c67e20a0084254681313edf6558",
+    "size": 2020768,
+    "date": "2026-12-19",
+    "notes": "自动门禁通过：Use HTTP Basic extraheader for k350-firmware push in OTA release workflow",
+    "target": "K350LD",
+    "build_id": "1480c6bb1d00",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@7a92fea3b9cf6173a9f7508b5e5b300deef13592/firmware/k350_lidar_2.0.81.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@7a92fea3b9cf6173a9f7508b5e5b300deef13592/firmware/k350_lidar_2.0.81.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@7a92fea3b9cf6173a9f7508b5e5b300deef13592/firmware/k350_lidar_2.0.81.bin"
+    ]
+  },
+  {
     "ver": "2.0.68",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.68.bin",
     "sha256": "b2f6d2a1c5ddb410eab79fbe26ddbf6c824e2f2c1e04c13727f7a8d898ab75fc",
