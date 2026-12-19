@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.84",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.84.bin",
+    "sha256": "c8645857c4ea2cac1888bb090dc48038b7b14a56f817756b62d7d2dd0665c1c6",
+    "sig": "603a3f74b57eb7888b516d48987f405550d6a745abed07e082569094da2734096dd477900cf3ae64aec6cee730861f67cae3e9629b441342864009fe65b3edf9",
+    "size": 2029632,
+    "date": "2026-12-19",
+    "notes": "自动门禁通过：2.0.84 校正受限跟随负载补偿、短门柱修正和卡停取证",
+    "target": "K350LD",
+    "build_id": "693a50fab414",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@5b28e4395a7a2733e3f3299ee44a2d17285ec93c/firmware/k350_lidar_2.0.84.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@5b28e4395a7a2733e3f3299ee44a2d17285ec93c/firmware/k350_lidar_2.0.84.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@5b28e4395a7a2733e3f3299ee44a2d17285ec93c/firmware/k350_lidar_2.0.84.bin"
+    ]
+  },
+  {
     "ver": "2.0.83",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.83.bin",
     "sha256": "c3405e61f9db5da88f1bf1abe93bab621daa04c4531765cb05927fc49cfe9d0f",
