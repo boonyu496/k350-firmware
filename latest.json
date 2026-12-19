@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.84",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.84.bin",
-  "sha256": "c8645857c4ea2cac1888bb090dc48038b7b14a56f817756b62d7d2dd0665c1c6",
-  "sig": "603a3f74b57eb7888b516d48987f405550d6a745abed07e082569094da2734096dd477900cf3ae64aec6cee730861f67cae3e9629b441342864009fe65b3edf9",
-  "size": 2029632,
+  "ver": "2.0.85",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.85.bin",
+  "sha256": "ce1080e49cdeef525a1ea4e66fd3d9dc40e9d1d87f86db30a2db8c7e69f248a0",
+  "sig": "50738458caf131eeaf68e56428e15ea973c98d61df5b85a3b5139d0cc05d02650ef5f9fb36b87d4df86a109b799c9a5b6de6657a24ed7a700ca9f6565eec99eb",
+  "size": 2029664,
   "date": "2026-12-19",
-  "notes": "自动门禁通过：2.0.84 校正受限跟随负载补偿、短门柱修正和卡停取证",
+  "notes": "自动门禁通过：2.0.85 雷达低位保持解除时首帧有效硬接触立即拦停",
   "target": "K350LD",
-  "build_id": "693a50fab414",
+  "build_id": "a06f7103b90d",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@5b28e4395a7a2733e3f3299ee44a2d17285ec93c/firmware/k350_lidar_2.0.84.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@5b28e4395a7a2733e3f3299ee44a2d17285ec93c/firmware/k350_lidar_2.0.84.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@5b28e4395a7a2733e3f3299ee44a2d17285ec93c/firmware/k350_lidar_2.0.84.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@565e9a3dd2b2a61d590b137690677db652c95d3c/firmware/k350_lidar_2.0.85.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@565e9a3dd2b2a61d590b137690677db652c95d3c/firmware/k350_lidar_2.0.85.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@565e9a3dd2b2a61d590b137690677db652c95d3c/firmware/k350_lidar_2.0.85.bin"
   ]
 }
