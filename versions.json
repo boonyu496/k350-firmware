@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.83",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.83.bin",
+    "sha256": "c3405e61f9db5da88f1bf1abe93bab621daa04c4531765cb05927fc49cfe9d0f",
+    "sig": "ac478587f1e64b9911a816acbdfd1e967ccc49c416df9305cb0ed1237cc43814da94bbde338e71834debc79e7fbc5ab7dc73554cf50ac7dee25aab9123cd807e",
+    "size": 2027872,
+    "date": "2026-12-19",
+    "notes": "自动门禁通过：2.0.83 修复停车点云回传被误拦截，保留 OTA 握手保护",
+    "target": "K350LD",
+    "build_id": "c060ee78bc55",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@aa010071da553bd4c0ff5bee3ce1aecd833af9cb/firmware/k350_lidar_2.0.83.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@aa010071da553bd4c0ff5bee3ce1aecd833af9cb/firmware/k350_lidar_2.0.83.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@aa010071da553bd4c0ff5bee3ce1aecd833af9cb/firmware/k350_lidar_2.0.83.bin"
+    ]
+  },
+  {
     "ver": "2.0.82",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.82.bin",
     "sha256": "130a0cdbd4a0f3b4f49addc8b7b5b926df71e427b8c93aca999c48167876c6fc",
