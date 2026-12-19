@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.82",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.82.bin",
+    "sha256": "130a0cdbd4a0f3b4f49addc8b7b5b926df71e427b8c93aca999c48167876c6fc",
+    "sig": "f2151a6891569c8361422ce9bd5c42359f8ba82e52adb4df21f1e5992092219272d45e3dfc6511ff5543de1a47765b0f72d5b23f4e88e365f9fee38e6e6ded6a",
+    "size": 2027584,
+    "date": "2026-12-19",
+    "notes": "自动门禁通过：2.0.82 停车自动回传卡停点云，接入双协议离线复核",
+    "target": "K350LD",
+    "build_id": "40c62c87068f",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@c40b9c8dcd56e212d6b80890a56c221dc2ecd0c1/firmware/k350_lidar_2.0.82.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@c40b9c8dcd56e212d6b80890a56c221dc2ecd0c1/firmware/k350_lidar_2.0.82.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@c40b9c8dcd56e212d6b80890a56c221dc2ecd0c1/firmware/k350_lidar_2.0.82.bin"
+    ]
+  },
+  {
     "ver": "2.0.81",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.81.bin",
     "sha256": "ba8c1582b18e4c5fd92bcfea029b8cece217d7d04db1c4c9f48e721d2da58513",
