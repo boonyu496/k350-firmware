@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.88",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.88.bin",
+    "sha256": "87cb5dc092a550842912ee050f969b2be63c4fe888dd1946834736769389b0d5",
+    "sig": "0a0c4e2e657f1c241db29015c7a69320d8c02590aaee52e163ef577b823f638d344508dcbc82eb90d6556a9f4fc683d0a300152e086cfedaf70a05f01bdd8e15",
+    "size": 2041504,
+    "date": "2026-12-20",
+    "notes": "自动门禁通过：2.0.88 门口分段差速对准、窄门纠偏与双协议精选回放",
+    "target": "K350LD",
+    "build_id": "f4c5b1ee9e07",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@eb12bb96a04c4265739b2d1496f8e0cfee5fad3f/firmware/k350_lidar_2.0.88.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@eb12bb96a04c4265739b2d1496f8e0cfee5fad3f/firmware/k350_lidar_2.0.88.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@eb12bb96a04c4265739b2d1496f8e0cfee5fad3f/firmware/k350_lidar_2.0.88.bin"
+    ]
+  },
+  {
     "ver": "2.0.87",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.87.bin",
     "sha256": "2d34970627fc533324071b5b7cc444808517929766cb94796b624151a3142bed",
