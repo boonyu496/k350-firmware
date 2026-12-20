@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.92",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.92.bin",
+    "sha256": "50463dd1f672b477f120397cba43b854aa38c4dcb2fd7899baae28e56f84658c",
+    "sig": "a00db78412e2a2cf22b3dba3a6700bd1d8524727e1bedaa2b99a433c8e29bb6e9960868309d3b7a5fb4c28f8f04b27fb0791d528d9148be0936eb8776090ae53",
+    "size": 2050208,
+    "date": "2026-12-20",
+    "notes": "自动门禁通过：2.0.92 雷达版按实测净空和轮速优化窄道差速及转向判断，保留倒车限制，门口与掉头待实车复验",
+    "target": "K350LD",
+    "build_id": "835da011e41b",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@a6ef2a93be8e85952c539dc1eb0dc497992b4c80/firmware/k350_lidar_2.0.92.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@a6ef2a93be8e85952c539dc1eb0dc497992b4c80/firmware/k350_lidar_2.0.92.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@a6ef2a93be8e85952c539dc1eb0dc497992b4c80/firmware/k350_lidar_2.0.92.bin"
+    ]
+  },
+  {
     "ver": "2.0.91",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.91.bin",
     "sha256": "fd0841f69f8e28736ab6ad95c20c121a489869ad13b134c088ee936af0727f5c",
