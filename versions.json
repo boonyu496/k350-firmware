@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.87",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.87.bin",
+    "sha256": "2d34970627fc533324071b5b7cc444808517929766cb94796b624151a3142bed",
+    "sig": "ec14db2c770e4f517f46ef3a3fd75b64f2b44dfaf26aed2041f1b889376f90df052a8e07f8a13bea6224fcecca16a2a3d1b4149310cc48e1d3b80b229750945a",
+    "size": 2034704,
+    "date": "2026-12-20",
+    "notes": "自动门禁通过：2.0.87 Bound optical-loss creep and qualify rear turns independently of reverse travel",
+    "target": "K350LD",
+    "build_id": "86218a43f9de",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@b1d80ded1522b7a8957aaa386cfbaa20126868c6/firmware/k350_lidar_2.0.87.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@b1d80ded1522b7a8957aaa386cfbaa20126868c6/firmware/k350_lidar_2.0.87.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@b1d80ded1522b7a8957aaa386cfbaa20126868c6/firmware/k350_lidar_2.0.87.bin"
+    ]
+  },
+  {
     "ver": "2.0.86",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.86.bin",
     "sha256": "b1b923981e94bd01eeb84cf9d7ac493708f4cf88f7802c8755ed205f4cb701ce",
