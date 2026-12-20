@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.89",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.89.bin",
-  "sha256": "333daefce66f1ac140da81cdbdc886b979d042c818919685402f20e086dc4ef4",
-  "sig": "0c1aea5c1aabf3d0d058ea1da21af1597415d66cd8b48c74dfee44f1004ad231ecd813e6ab2078e543335183a4533041464a5f85d5f224778e7595b182c21c39",
-  "size": 2043824,
+  "ver": "2.0.90",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.90.bin",
+  "sha256": "8cb45c5152b014e3072101c34efd2465e5f766aee8dc3475aec466c989675e21",
+  "sig": "bc7d5bb7785819364b7bf2c0c52a33fe6f2a02bbed0a2a076e170209cc8da38cec2db224bca16c524f43ecbfda61fb89263331630ffeb69ae58795891df8db91",
+  "size": 2047840,
   "date": "2026-12-20",
-  "notes": "自动门禁通过：在架构页按开机记录显示功能生效、拦截与历史证据",
+  "notes": "自动门禁通过：同步 2.0.90 功能清单、卡停送达条件和 ARC 现场复核口径",
   "target": "K350LD",
-  "build_id": "6d0357e4bf08",
+  "build_id": "7c15837e1a2b",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@5f55fc90f082cea003ab1fcdc21e2bebb8518632/firmware/k350_lidar_2.0.89.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@5f55fc90f082cea003ab1fcdc21e2bebb8518632/firmware/k350_lidar_2.0.89.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@5f55fc90f082cea003ab1fcdc21e2bebb8518632/firmware/k350_lidar_2.0.89.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@ac63e09c9c4bd986e4efb96a8e6a7b01eeee6502/firmware/k350_lidar_2.0.90.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@ac63e09c9c4bd986e4efb96a8e6a7b01eeee6502/firmware/k350_lidar_2.0.90.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@ac63e09c9c4bd986e4efb96a8e6a7b01eeee6502/firmware/k350_lidar_2.0.90.bin"
   ]
 }
