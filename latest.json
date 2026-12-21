@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.93",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.93.bin",
-  "sha256": "e3438a7659d431f36a52dfe092388b412f19a6759f779fb5e09237cf6494945f",
-  "sig": "690c5200ced5daa6acccf3478a25d27f2637d5685454ff83d7434caa121699e7a5183d268738fa74fae0b6fc486dbd4c4abe21d4348c9a71027da672d416853d",
-  "size": 2052368,
+  "ver": "2.0.94",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.94.bin",
+  "sha256": "9b2338b766c2e66208b45123c38886d3a6b1e227fb46a34ef9faa9afd964d82a",
+  "sig": "553fa1a61c1c4c15413916baf7cc8717e237cd6eb01ff8c6c9d36b1d70d0d51105c79c09a29d9dc21c5866165805daa50264bf32724d008ea2b0978938b9f156",
+  "size": 2055552,
   "date": "2026-12-21",
-  "notes": "自动门禁通过：2.0.93 雷达版修复停车续传与失联采集，优化窄道直行及传感器恢复，门口对转、原地对准与大差速待实车复验",
+  "notes": "自动门禁通过：2.0.94 雷达版解锁窄道差速与门口对准、接入侧卡短退与空旷出门、修复右轮低速补推及解除永久熔断锁，同步升级 2D 复盘页",
   "target": "K350LD",
-  "build_id": "be0b9f66413f",
+  "build_id": "773f8f3f5397",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@ab55f24acc372c9d48834ccd34bd2ef29dc1c129/firmware/k350_lidar_2.0.93.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@ab55f24acc372c9d48834ccd34bd2ef29dc1c129/firmware/k350_lidar_2.0.93.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@ab55f24acc372c9d48834ccd34bd2ef29dc1c129/firmware/k350_lidar_2.0.93.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@7c468ddd9c501fb7a089d1b2d838777d1121d80c/firmware/k350_lidar_2.0.94.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@7c468ddd9c501fb7a089d1b2d838777d1121d80c/firmware/k350_lidar_2.0.94.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@7c468ddd9c501fb7a089d1b2d838777d1121d80c/firmware/k350_lidar_2.0.94.bin"
   ]
 }
