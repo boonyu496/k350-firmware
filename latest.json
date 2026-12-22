@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.95",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.95.bin",
-  "sha256": "21e50683138fa077bd3aa1377e20122d34b8d870bec7453ba7efbb7dc7bfeed4",
-  "sig": "afad6caeb880d6ea28070c0886f0ae6695817297162c2685b7d71176053c5f103bd71afbedf0749d396a9d56cde5f00cc9ea6deacadb94e18005a01e310c7a3a",
-  "size": 2061328,
+  "ver": "2.0.96",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.96.bin",
+  "sha256": "925f0376128f4890666fce361f38a390aec32977544e5d0f434409178d31e327",
+  "sig": "e23680ae24d3b0afec49cebe8fbc58c84780579b74c638cbb54348347025bc2bd0d138aee95963aa7b025dc91f40a87457a29d65d57d6c5311c2d673dfa2b9ea",
+  "size": 2063584,
   "date": "2026-12-22",
-  "notes": "自动门禁通过：按实测轴位扫掠整圆，停稳后按实时方位差速掉头",
+  "notes": "自动门禁通过：发布 v2.0.96：自学习解耦、激光版影子寻优门禁与网络层 DRAM 修复",
   "target": "K350LD",
-  "build_id": "0bea76874610",
+  "build_id": "e9c02cf60ebd",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@7c8c0c3362d952377041cd90431b627cba1d2870/firmware/k350_lidar_2.0.95.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@7c8c0c3362d952377041cd90431b627cba1d2870/firmware/k350_lidar_2.0.95.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@7c8c0c3362d952377041cd90431b627cba1d2870/firmware/k350_lidar_2.0.95.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@f360042dda21ff545161688b35f11234ec5d7c77/firmware/k350_lidar_2.0.96.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@f360042dda21ff545161688b35f11234ec5d7c77/firmware/k350_lidar_2.0.96.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@f360042dda21ff545161688b35f11234ec5d7c77/firmware/k350_lidar_2.0.96.bin"
   ]
 }
