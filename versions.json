@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.95",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.95.bin",
+    "sha256": "21e50683138fa077bd3aa1377e20122d34b8d870bec7453ba7efbb7dc7bfeed4",
+    "sig": "afad6caeb880d6ea28070c0886f0ae6695817297162c2685b7d71176053c5f103bd71afbedf0749d396a9d56cde5f00cc9ea6deacadb94e18005a01e310c7a3a",
+    "size": 2061328,
+    "date": "2026-12-22",
+    "notes": "自动门禁通过：按实测轴位扫掠整圆，停稳后按实时方位差速掉头",
+    "target": "K350LD",
+    "build_id": "0bea76874610",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@7c8c0c3362d952377041cd90431b627cba1d2870/firmware/k350_lidar_2.0.95.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@7c8c0c3362d952377041cd90431b627cba1d2870/firmware/k350_lidar_2.0.95.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@7c8c0c3362d952377041cd90431b627cba1d2870/firmware/k350_lidar_2.0.95.bin"
+    ]
+  },
+  {
     "ver": "2.0.94",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.94.bin",
     "sha256": "9b2338b766c2e66208b45123c38886d3a6b1e227fb46a34ef9faa9afd964d82a",
