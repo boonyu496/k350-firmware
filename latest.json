@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.96",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.96.bin",
-  "sha256": "925f0376128f4890666fce361f38a390aec32977544e5d0f434409178d31e327",
-  "sig": "e23680ae24d3b0afec49cebe8fbc58c84780579b74c638cbb54348347025bc2bd0d138aee95963aa7b025dc91f40a87457a29d65d57d6c5311c2d673dfa2b9ea",
-  "size": 2063584,
+  "ver": "2.0.97",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.97.bin",
+  "sha256": "e5b72b22876f49d9d6fc5c042736327dddc948991b07e482ec9f1fb1fc619f4f",
+  "sig": "991aca4fbdba8cf87c701572afb9df9b82361f5c0c1872798725734dc7eb4c3824819e54f1142c8009944a1f2c8761647bac7e9aa69f582709e40d340ad41069",
+  "size": 2064608,
   "date": "2026-12-22",
-  "notes": "自动门禁通过：发布 v2.0.96：自学习解耦、激光版影子寻优门禁与网络层 DRAM 修复",
+  "notes": "自动门禁通过：发布 v2.0.97：户外净空与强光巡航解锁、坡道增扭保活、门口直退及重连遥测修复",
   "target": "K350LD",
-  "build_id": "e9c02cf60ebd",
+  "build_id": "79afead78a74",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@f360042dda21ff545161688b35f11234ec5d7c77/firmware/k350_lidar_2.0.96.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@f360042dda21ff545161688b35f11234ec5d7c77/firmware/k350_lidar_2.0.96.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@f360042dda21ff545161688b35f11234ec5d7c77/firmware/k350_lidar_2.0.96.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@2db456e78c9b86cc1d8a89adc1f02b12120de5f3/firmware/k350_lidar_2.0.97.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@2db456e78c9b86cc1d8a89adc1f02b12120de5f3/firmware/k350_lidar_2.0.97.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@2db456e78c9b86cc1d8a89adc1f02b12120de5f3/firmware/k350_lidar_2.0.97.bin"
   ]
 }
