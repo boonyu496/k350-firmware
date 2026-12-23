@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.100",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.100.bin",
+    "sha256": "11d0f9dcbe5db98923002852ebf6f133ccc57f6f4fc925aea7239664567cf2bf",
+    "sig": "1882aaf9758b63978ee69ff4a12cc7e420eedbf00e91ce07e816e601d1db5f04ed198c24eefd0fc7ce7508431be17cbfa768289f12101871da7e675f318a2e24",
+    "size": 2065808,
+    "date": "2026-12-23",
+    "notes": "发布 v2.0.100：放行门口开阔直行出口，修复户外部分回波强光巡航超时",
+    "target": "K350LD",
+    "build_id": "09b0cd1859bc",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@e7d6262f6a24dfe6aa57f33c28f1791bad800395/firmware/k350_lidar_2.0.100.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@e7d6262f6a24dfe6aa57f33c28f1791bad800395/firmware/k350_lidar_2.0.100.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@e7d6262f6a24dfe6aa57f33c28f1791bad800395/firmware/k350_lidar_2.0.100.bin"
+    ]
+  },
+  {
     "ver": "2.0.99",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.99.bin",
     "sha256": "4e53135ec9f68509fa54b4a3aa0ba7969a4be8c073a6ac975daa8e16f041c627",
