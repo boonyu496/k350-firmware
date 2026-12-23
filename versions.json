@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.99",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.99.bin",
+    "sha256": "4e53135ec9f68509fa54b4a3aa0ba7969a4be8c073a6ac975daa8e16f041c627",
+    "sig": "d08359f0599ed94c16052af2fe62f53902d4b039f721a04056d0dc4d22b1f28debaaac593a5e4162bc8fa79861ee17f136534d633a7f360cb2c740ebb00a1ddf",
+    "size": 2065568,
+    "date": "2026-12-23",
+    "notes": "发布 v2.0.99：卡停切片以规划器停止区为准，避免开局 FW_NEAR 空占唯一切片槽",
+    "target": "K350LD",
+    "build_id": "5ee1911d7a0e",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@892197f28f3952e3d491a8ba6ecea4d976700f70/firmware/k350_lidar_2.0.99.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@892197f28f3952e3d491a8ba6ecea4d976700f70/firmware/k350_lidar_2.0.99.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@892197f28f3952e3d491a8ba6ecea4d976700f70/firmware/k350_lidar_2.0.99.bin"
+    ]
+  },
+  {
     "ver": "2.0.98",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.98.bin",
     "sha256": "9949831a03c80d90d396af9e3db7191f141ac66e078966f234580d8ca91de9e1",
