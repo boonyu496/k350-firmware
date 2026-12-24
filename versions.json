@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.102",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.102.bin",
+    "sha256": "dfd9a31ae26fb7db119ec723f3a082813793f99cb36eb3ebcdaf8e76eaf4d9c8",
+    "sig": "a59a9a26059117ea1754470cfd5feefb0c89355ecef764c3470dec24813cbd3ec2cddfe4b6b8344ae1d3efa43f8afcac6bc8ec87d2ce29a7f22804afff8e1403",
+    "size": 2066528,
+    "date": "2026-12-24",
+    "notes": "自动门禁通过：发布 v2.0.102：车端自学习分组落盘、归档脱敏诊断与影子评分、点云跟随失败归因",
+    "target": "K350LD",
+    "build_id": "e013744e09c4",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@44ae88a5b1e80d154ff140966a8a0cd010dcefef/firmware/k350_lidar_2.0.102.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@44ae88a5b1e80d154ff140966a8a0cd010dcefef/firmware/k350_lidar_2.0.102.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@44ae88a5b1e80d154ff140966a8a0cd010dcefef/firmware/k350_lidar_2.0.102.bin"
+    ]
+  },
+  {
     "ver": "2.0.101",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.101.bin",
     "sha256": "7b1735d517844f848f7729cfbb5fb67349e2dd75befe988b5d608cce696f761f",
