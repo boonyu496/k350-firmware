@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.101",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.101.bin",
+    "sha256": "7b1735d517844f848f7729cfbb5fb67349e2dd75befe988b5d608cce696f761f",
+    "sig": "734e6dfb705d289593c409575aab626a1f3dee5377dd474af6f66cab79f05fbb72780012081163359faa4cd2d60f276fc73c768db463e4d9c0c081aae9442b8d",
+    "size": 2066208,
+    "date": "2026-12-24",
+    "notes": "自动门禁通过：发布 v2.0.101：过道单侧提前微转、受阻持续补力与滑行计时修复",
+    "target": "K350LD",
+    "build_id": "aedf96dd8ac6",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@a101500e4ccb87594422ccb0645d7d58764ebb22/firmware/k350_lidar_2.0.101.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@a101500e4ccb87594422ccb0645d7d58764ebb22/firmware/k350_lidar_2.0.101.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@a101500e4ccb87594422ccb0645d7d58764ebb22/firmware/k350_lidar_2.0.101.bin"
+    ]
+  },
+  {
     "ver": "2.0.100",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.100.bin",
     "sha256": "11d0f9dcbe5db98923002852ebf6f133ccc57f6f4fc925aea7239664567cf2bf",
