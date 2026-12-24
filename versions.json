@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.105",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.105.bin",
+    "sha256": "a7310c2befeb2acb6d32629efeb61675d57990c1db59be2050e38534c69c29e8",
+    "sig": "14fedb6e927db73bf50e1abb0b4408fdd96b7397d953d1e2f1aef56a9caf6f84acd619f68b504108eac9edb2795c8ab7d27c74ff87c44921fa1be70ff4f75092",
+    "size": 2068656,
+    "date": "2026-12-24",
+    "notes": "自动门禁通过：发布 v2.0.105：保护自学习转向落盘/恢复范围、标明激光受限停车首因并在原架构页展示六步数据飞轮",
+    "target": "K350LD",
+    "build_id": "c922cc3a7d7c",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@10b32b958b2a18d27670dce1d5803ca83df33b91/firmware/k350_lidar_2.0.105.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@10b32b958b2a18d27670dce1d5803ca83df33b91/firmware/k350_lidar_2.0.105.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@10b32b958b2a18d27670dce1d5803ca83df33b91/firmware/k350_lidar_2.0.105.bin"
+    ]
+  },
+  {
     "ver": "2.0.104",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.104.bin",
     "sha256": "4036c980400650620865de3c8b80c1da105b588c4a56f73cb9c8a61b8bf6640a",
