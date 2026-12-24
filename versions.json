@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.103",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.103.bin",
+    "sha256": "c258dd2a5758ceea674ec923af4c30f94961ac07390b9ca254863d107108cf9e",
+    "sig": "e9aa0c2b44ca55d0da5c2931608c9064ae51e006dc276d0ee6d28db38f3af6f3a5e5b277c031770b760e012bd92b4099c61357f5dc5fd3cafa2bf237897912f8",
+    "size": 2067648,
+    "date": "2026-12-24",
+    "notes": "自动门禁通过：发布 v2.0.103：门口对准两圈防抖、关手环安全落盘自学习与 120 cm/s 巡航上限",
+    "target": "K350LD",
+    "build_id": "745c7d5b5229",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@64917a2b17ee407ba191b73c38de2e0b36ba1326/firmware/k350_lidar_2.0.103.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@64917a2b17ee407ba191b73c38de2e0b36ba1326/firmware/k350_lidar_2.0.103.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@64917a2b17ee407ba191b73c38de2e0b36ba1326/firmware/k350_lidar_2.0.103.bin"
+    ]
+  },
+  {
     "ver": "2.0.102",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.102.bin",
     "sha256": "dfd9a31ae26fb7db119ec723f3a082813793f99cb36eb3ebcdaf8e76eaf4d9c8",

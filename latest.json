@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.102",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.102.bin",
-  "sha256": "dfd9a31ae26fb7db119ec723f3a082813793f99cb36eb3ebcdaf8e76eaf4d9c8",
-  "sig": "a59a9a26059117ea1754470cfd5feefb0c89355ecef764c3470dec24813cbd3ec2cddfe4b6b8344ae1d3efa43f8afcac6bc8ec87d2ce29a7f22804afff8e1403",
-  "size": 2066528,
+  "ver": "2.0.103",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.103.bin",
+  "sha256": "c258dd2a5758ceea674ec923af4c30f94961ac07390b9ca254863d107108cf9e",
+  "sig": "e9aa0c2b44ca55d0da5c2931608c9064ae51e006dc276d0ee6d28db38f3af6f3a5e5b277c031770b760e012bd92b4099c61357f5dc5fd3cafa2bf237897912f8",
+  "size": 2067648,
   "date": "2026-12-24",
-  "notes": "自动门禁通过：发布 v2.0.102：车端自学习分组落盘、归档脱敏诊断与影子评分、点云跟随失败归因",
+  "notes": "自动门禁通过：发布 v2.0.103：门口对准两圈防抖、关手环安全落盘自学习与 120 cm/s 巡航上限",
   "target": "K350LD",
-  "build_id": "e013744e09c4",
+  "build_id": "745c7d5b5229",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@44ae88a5b1e80d154ff140966a8a0cd010dcefef/firmware/k350_lidar_2.0.102.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@44ae88a5b1e80d154ff140966a8a0cd010dcefef/firmware/k350_lidar_2.0.102.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@44ae88a5b1e80d154ff140966a8a0cd010dcefef/firmware/k350_lidar_2.0.102.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@64917a2b17ee407ba191b73c38de2e0b36ba1326/firmware/k350_lidar_2.0.103.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@64917a2b17ee407ba191b73c38de2e0b36ba1326/firmware/k350_lidar_2.0.103.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@64917a2b17ee407ba191b73c38de2e0b36ba1326/firmware/k350_lidar_2.0.103.bin"
   ]
 }
