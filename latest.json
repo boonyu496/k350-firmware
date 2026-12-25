@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.106",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.106.bin",
-  "sha256": "8dd00ade2dc948643a7682d8c3b29775e1d02813dcafdc9ab46d84010c01cae1",
-  "sig": "8fd3812f80112c2771a2779026b65540c94fe064b09ce430327f17502df21a633842ffbe020895a21e313308325bfb57664c4caeed1b7486dd3688fe189421dc",
-  "size": 2069456,
+  "ver": "2.0.107",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.107.bin",
+  "sha256": "bc68caa3b7ba9da0c0235a65e9e2f46fac0712155cd0b84f042ce6056b090883",
+  "sig": "e5006e672360b2ebd7c69bd5ea4ecc9fe74e0e91623636eabe4c29d03e51c765fdddf6ccb9f42d84e897b20dc6800adea7d5bd20c98877dbb9b9bc0cc03253a6",
+  "size": 2078400,
   "date": "2026-12-25",
-  "notes": "自动门禁通过：发布 v2.0.106：巡航实测净空归档、3 秒短停黑匣子上传、自学习联合边界投影与跨趟影子顾问",
+  "notes": "自动门禁通过：发布 v2.0.107：车端坡度/滑行/起步/节奏正交自学习接入控制与跨趟 NVS 保存恢复",
   "target": "K350LD",
-  "build_id": "ec160655e974",
+  "build_id": "34214b09eb12",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@7ad799d7322a6d184b409746722f0051c86ba2d5/firmware/k350_lidar_2.0.106.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@7ad799d7322a6d184b409746722f0051c86ba2d5/firmware/k350_lidar_2.0.106.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@7ad799d7322a6d184b409746722f0051c86ba2d5/firmware/k350_lidar_2.0.106.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@54717decd9088d2a30eb29cf3def59cf4e917d38/firmware/k350_lidar_2.0.107.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@54717decd9088d2a30eb29cf3def59cf4e917d38/firmware/k350_lidar_2.0.107.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@54717decd9088d2a30eb29cf3def59cf4e917d38/firmware/k350_lidar_2.0.107.bin"
   ]
 }
