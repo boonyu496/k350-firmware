@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.106",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.106.bin",
+    "sha256": "8dd00ade2dc948643a7682d8c3b29775e1d02813dcafdc9ab46d84010c01cae1",
+    "sig": "8fd3812f80112c2771a2779026b65540c94fe064b09ce430327f17502df21a633842ffbe020895a21e313308325bfb57664c4caeed1b7486dd3688fe189421dc",
+    "size": 2069456,
+    "date": "2026-12-25",
+    "notes": "自动门禁通过：发布 v2.0.106：巡航实测净空归档、3 秒短停黑匣子上传、自学习联合边界投影与跨趟影子顾问",
+    "target": "K350LD",
+    "build_id": "ec160655e974",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@7ad799d7322a6d184b409746722f0051c86ba2d5/firmware/k350_lidar_2.0.106.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@7ad799d7322a6d184b409746722f0051c86ba2d5/firmware/k350_lidar_2.0.106.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@7ad799d7322a6d184b409746722f0051c86ba2d5/firmware/k350_lidar_2.0.106.bin"
+    ]
+  },
+  {
     "ver": "2.0.105",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.105.bin",
     "sha256": "a7310c2befeb2acb6d32629efeb61675d57990c1db59be2050e38534c69c29e8",
