@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.108",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.108.bin",
+    "sha256": "a14c77e4aa4d187fbdea72e027a9dd8d6d20f85d2bc16233df7ae2028b365cdf",
+    "sig": "56a2b70417731bbe7d2953cd900277a977ab4874067f81bb8c61d2a70a2dfb56fb9999e0cccae3bf8f12dc771b639be0ab3f10263c6c39c16088a6ed7e691617",
+    "size": 2079024,
+    "date": "2026-12-25",
+    "notes": "自动门禁通过：发布 v2.0.108：实测负载通道平路共模辨识、首次同步补发启动恢复事件与飞轮尾差及观测分项展示",
+    "target": "K350LD",
+    "build_id": "50a10ee6b7f3",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@d154e88807fa29af6984351a3ab5692a2fabec65/firmware/k350_lidar_2.0.108.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@d154e88807fa29af6984351a3ab5692a2fabec65/firmware/k350_lidar_2.0.108.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@d154e88807fa29af6984351a3ab5692a2fabec65/firmware/k350_lidar_2.0.108.bin"
+    ]
+  },
+  {
     "ver": "2.0.107",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.107.bin",
     "sha256": "bc68caa3b7ba9da0c0235a65e9e2f46fac0712155cd0b84f042ce6056b090883",
