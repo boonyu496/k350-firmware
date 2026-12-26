@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.109",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.109.bin",
-  "sha256": "e07f9f3ff5c870abe52bd3eb54ca3998ca4904165ea39e6b4a12524b4055a9ec",
-  "sig": "71904d9e42f9c4d054d96e1568814a2ac38625a7932f40fc35fc56854bae077518712bb6f7157fe8eb0effb8cc85faa24042131594ba67ce0b35fe1ebeaeb2f1",
-  "size": 2082352,
+  "ver": "2.0.110",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.110.bin",
+  "sha256": "b596bb3c83d4be509005778633117fc00a6e6f666a52c4357771606faa40c7de",
+  "sig": "4d0883b252f67bfa3f2b9323a3679e78890f50eee48fae101965475f54c2cc9c26f4f512b95ccc09b749328d3ea83d325639e83356f3ed4d9c4e62a729a2c9ed",
+  "size": 2082784,
   "date": "2026-12-26",
-  "notes": "自动门禁通过：发布 v2.0.109：采集完整性与四层限速取证、故障归因统一、自动恢复停稳隔离及 MIX/无脉冲底盘修复",
+  "notes": "自动门禁通过：发布 v2.0.110：6 Hz 巡航延续与带载补力、静止 LD1 30 s 降频及云端 drive20 拒收原因与 LD1 扇区保真",
   "target": "K350LD",
-  "build_id": "f834c9cc47f1",
+  "build_id": "fb313140208a",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@6d1bdb3c094f70a0759ce35d0bf3bd331fdff522/firmware/k350_lidar_2.0.109.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@6d1bdb3c094f70a0759ce35d0bf3bd331fdff522/firmware/k350_lidar_2.0.109.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@6d1bdb3c094f70a0759ce35d0bf3bd331fdff522/firmware/k350_lidar_2.0.109.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@2f45ce0fbd5bbd533d7fe8c3da3c55bb9e7148dd/firmware/k350_lidar_2.0.110.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@2f45ce0fbd5bbd533d7fe8c3da3c55bb9e7148dd/firmware/k350_lidar_2.0.110.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@2f45ce0fbd5bbd533d7fe8c3da3c55bb9e7148dd/firmware/k350_lidar_2.0.110.bin"
   ]
 }
