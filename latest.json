@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.108",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.108.bin",
-  "sha256": "a14c77e4aa4d187fbdea72e027a9dd8d6d20f85d2bc16233df7ae2028b365cdf",
-  "sig": "56a2b70417731bbe7d2953cd900277a977ab4874067f81bb8c61d2a70a2dfb56fb9999e0cccae3bf8f12dc771b639be0ab3f10263c6c39c16088a6ed7e691617",
-  "size": 2079024,
-  "date": "2026-12-25",
-  "notes": "自动门禁通过：发布 v2.0.108：实测负载通道平路共模辨识、首次同步补发启动恢复事件与飞轮尾差及观测分项展示",
+  "ver": "2.0.109",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.109.bin",
+  "sha256": "e07f9f3ff5c870abe52bd3eb54ca3998ca4904165ea39e6b4a12524b4055a9ec",
+  "sig": "71904d9e42f9c4d054d96e1568814a2ac38625a7932f40fc35fc56854bae077518712bb6f7157fe8eb0effb8cc85faa24042131594ba67ce0b35fe1ebeaeb2f1",
+  "size": 2082352,
+  "date": "2026-12-26",
+  "notes": "自动门禁通过：发布 v2.0.109：采集完整性与四层限速取证、故障归因统一、自动恢复停稳隔离及 MIX/无脉冲底盘修复",
   "target": "K350LD",
-  "build_id": "50a10ee6b7f3",
+  "build_id": "f834c9cc47f1",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@d154e88807fa29af6984351a3ab5692a2fabec65/firmware/k350_lidar_2.0.108.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@d154e88807fa29af6984351a3ab5692a2fabec65/firmware/k350_lidar_2.0.108.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@d154e88807fa29af6984351a3ab5692a2fabec65/firmware/k350_lidar_2.0.108.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@6d1bdb3c094f70a0759ce35d0bf3bd331fdff522/firmware/k350_lidar_2.0.109.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@6d1bdb3c094f70a0759ce35d0bf3bd331fdff522/firmware/k350_lidar_2.0.109.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@6d1bdb3c094f70a0759ce35d0bf3bd331fdff522/firmware/k350_lidar_2.0.109.bin"
   ]
 }
