@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.113",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.113.bin",
+    "sha256": "018273fe399fe8ffbc77868e00c9696dc798f52bfbe7572d46b1a3e12a3b0519",
+    "sig": "4521253a384fc9ab1285177150e11805430f9339e3414237879e5b23125e61557b13ba3e074e0e95c0bb610decc4dd9d47015b5b5f2fb28916cdaf67cebd3fd6",
+    "size": 2091648,
+    "date": "2026-12-27",
+    "notes": "自动门禁通过：发布 v2.0.113：同拍规划与驱动可观测证据、有向原地对准步幅与光学分类收口、窄道纠偏与等待限速修正",
+    "target": "K350LD",
+    "build_id": "a128aa312e8b",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@20c1aa0ceef2a372c1212a1768040bdcb2f834ae/firmware/k350_lidar_2.0.113.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@20c1aa0ceef2a372c1212a1768040bdcb2f834ae/firmware/k350_lidar_2.0.113.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@20c1aa0ceef2a372c1212a1768040bdcb2f834ae/firmware/k350_lidar_2.0.113.bin"
+    ]
+  },
+  {
     "ver": "2.0.112",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.112.bin",
     "sha256": "5d2a829503ff66a524bb03424c2fb75d9e8aa813df372eed9af37f789e422cd8",
