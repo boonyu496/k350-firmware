@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.113",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.113.bin",
-  "sha256": "018273fe399fe8ffbc77868e00c9696dc798f52bfbe7572d46b1a3e12a3b0519",
-  "sig": "4521253a384fc9ab1285177150e11805430f9339e3414237879e5b23125e61557b13ba3e074e0e95c0bb610decc4dd9d47015b5b5f2fb28916cdaf67cebd3fd6",
-  "size": 2091648,
+  "ver": "2.0.114",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.114.bin",
+  "sha256": "628406a6902a75eac0de089726d0092fc0312f6e673bd48471041917946eb4e7",
+  "sig": "e09065ac0a2fec8c418036b971d8bc3aa4b3ef5fae58f37cd5f954b3d87972ba59ea6abb9e4b2942682e21943819c98718180c6511349f3b8c2ae33fad0bc158",
+  "size": 2096672,
   "date": "2026-12-27",
-  "notes": "自动门禁通过：发布 v2.0.113：同拍规划与驱动可观测证据、有向原地对准步幅与光学分类收口、窄道纠偏与等待限速修正",
+  "notes": "自动门禁通过：发布 v2.0.114：人工采图拼图多姿态仿真闭环、短折返误刹与直行制动修正、MQTT 看门狗防护及摇杆部分回波支持",
   "target": "K350LD",
-  "build_id": "a128aa312e8b",
+  "build_id": "d55eb7537602",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@20c1aa0ceef2a372c1212a1768040bdcb2f834ae/firmware/k350_lidar_2.0.113.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@20c1aa0ceef2a372c1212a1768040bdcb2f834ae/firmware/k350_lidar_2.0.113.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@20c1aa0ceef2a372c1212a1768040bdcb2f834ae/firmware/k350_lidar_2.0.113.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@268d96525c4d11101c1bfc0f2e3ed43bbbef73bd/firmware/k350_lidar_2.0.114.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@268d96525c4d11101c1bfc0f2e3ed43bbbef73bd/firmware/k350_lidar_2.0.114.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@268d96525c4d11101c1bfc0f2e3ed43bbbef73bd/firmware/k350_lidar_2.0.114.bin"
   ]
 }
