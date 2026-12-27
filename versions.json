@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.111",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.111.bin",
+    "sha256": "8c3323740624e692c2fd3df0cbaf7c36f9f7e3ca0d4ff19582e84679521703eb",
+    "sig": "a6210d3f9f1f8907f7d8de1d7527066cb048acb4573ba68c58991ae364dc6bdb9cbb34f9e3d2c60b50b3ad206818b010943e08f30420bf5d7b1a70cdbb4496fd",
+    "size": 2085616,
+    "date": "2026-12-27",
+    "notes": "自动门禁通过：发布 v2.0.111：1244 纠直巡航限速与门柱纠偏、窄道起步补力、同拍规划遥测及单车采集器自动更新",
+    "target": "K350LD",
+    "build_id": "a9bec4f270ed",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@f093e14e8b8a81e6add3139b7d2ee5c6b713509c/firmware/k350_lidar_2.0.111.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@f093e14e8b8a81e6add3139b7d2ee5c6b713509c/firmware/k350_lidar_2.0.111.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@f093e14e8b8a81e6add3139b7d2ee5c6b713509c/firmware/k350_lidar_2.0.111.bin"
+    ]
+  },
+  {
     "ver": "2.0.110",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.110.bin",
     "sha256": "b596bb3c83d4be509005778633117fc00a6e6f666a52c4357771606faa40c7de",
