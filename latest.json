@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.111",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.111.bin",
-  "sha256": "8c3323740624e692c2fd3df0cbaf7c36f9f7e3ca0d4ff19582e84679521703eb",
-  "sig": "a6210d3f9f1f8907f7d8de1d7527066cb048acb4573ba68c58991ae364dc6bdb9cbb34f9e3d2c60b50b3ad206818b010943e08f30420bf5d7b1a70cdbb4496fd",
-  "size": 2085616,
+  "ver": "2.0.112",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.112.bin",
+  "sha256": "5d2a829503ff66a524bb03424c2fb75d9e8aa813df372eed9af37f789e422cd8",
+  "sig": "13c919680eaee13b28c96255e30743176cddef5e10c14bd4bba6733317f1360b609b77d70db1d61800c5e37c75229b9896ee490f3743853a3bd971468a15bc3c",
+  "size": 2086640,
   "date": "2026-12-27",
-  "notes": "自动门禁通过：发布 v2.0.111：1244 纠直巡航限速与门柱纠偏、窄道起步补力、同拍规划遥测及单车采集器自动更新",
+  "notes": "自动门禁通过：发布 v2.0.112：1249 弯道失脉冲修复、IND 浅弯巡航释放、OBST/AVOID 同拍规划与 checkpoint 列压缩 plan",
   "target": "K350LD",
-  "build_id": "a9bec4f270ed",
+  "build_id": "768d775428d8",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@f093e14e8b8a81e6add3139b7d2ee5c6b713509c/firmware/k350_lidar_2.0.111.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@f093e14e8b8a81e6add3139b7d2ee5c6b713509c/firmware/k350_lidar_2.0.111.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@f093e14e8b8a81e6add3139b7d2ee5c6b713509c/firmware/k350_lidar_2.0.111.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@e2266d2d13ce53e373c9500f6254f594166ae0ff/firmware/k350_lidar_2.0.112.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@e2266d2d13ce53e373c9500f6254f594166ae0ff/firmware/k350_lidar_2.0.112.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@e2266d2d13ce53e373c9500f6254f594166ae0ff/firmware/k350_lidar_2.0.112.bin"
   ]
 }
