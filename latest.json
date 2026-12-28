@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.118",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.118.bin",
-  "sha256": "f2dbe484c59ebe3ce4691940aed265cfb510fe080b6ca07d0340613cf6fc62fa",
-  "sig": "bdcead3b16ef740b34939335155ce0333c6e636cbd1b11d1fb4f3d698807f356443f2de03b7ab888668bf5b7e137138f489ede0d5594c5a277071b2406a05bcc",
-  "size": 2102560,
+  "ver": "2.0.119",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.119.bin",
+  "sha256": "b575d2383d84293502b466c5be9f779a0dab5ba42b4f504be03d9840f526db7a",
+  "sig": "2a40b285c0c1beb53707b7e01d487ab1d2b66e82f40437419f03acaa966fcc96151e15dacb8ba97a0cb1f5cceaf8af83f8df0eb69a618d0e38cb93698a817567",
+  "size": 2103904,
   "date": "2026-12-28",
-  "notes": "自动门禁通过：发布 v2.0.118：修复 1262 过道长等与侧墙震荡、去除 Lite-DWA 贴墙惩罚封顶并提速扫掠，修通云端 shadow 游标推进与跨缺口补传",
+  "notes": "自动门禁通过：发布 v2.0.119：修复 1264 出门口无中段卡死、中心弱跳低位长锁与停车满环覆盖未传行程，更正 trail_rms 角度口径",
   "target": "K350LD",
-  "build_id": "35b1642ff900",
+  "build_id": "50e4c034a6d6",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@221e2e5abed23b2bdeef436341f4cf2b648d4012/firmware/k350_lidar_2.0.118.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@221e2e5abed23b2bdeef436341f4cf2b648d4012/firmware/k350_lidar_2.0.118.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@221e2e5abed23b2bdeef436341f4cf2b648d4012/firmware/k350_lidar_2.0.118.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@da7e2c7e1eee18a9991b1677d75bab01baeb1296/firmware/k350_lidar_2.0.119.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@da7e2c7e1eee18a9991b1677d75bab01baeb1296/firmware/k350_lidar_2.0.119.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@da7e2c7e1eee18a9991b1677d75bab01baeb1296/firmware/k350_lidar_2.0.119.bin"
   ]
 }
