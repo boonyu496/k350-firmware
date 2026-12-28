@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.115",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.115.bin",
-  "sha256": "e119d852d1ea8a50582ffce45b3290b0bcae0e3121ed4ceedd0ba6c62af550de",
-  "sig": "70da6155bd4b899d0943659e56d55ff51b655e9f2b6cd7cb33bfb42f164865cc011331c4d5143f945375e1424de0925d1b961b00114a3ae56e24e37ac3725997",
-  "size": 2098912,
+  "ver": "2.0.116",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.116.bin",
+  "sha256": "971a53926621bf35851cabe458f32df2aebb96b07acee507a96e191adcf63d4e",
+  "sig": "aafbca7a73546cba7fdd5881a39583a3fd8516aac3e667dc03d74ad3c3e214c82b4f5252d105d890f01cf3972683139be39c3424ea9ad31a358d6a31f9522b88",
+  "size": 2100000,
   "date": "2026-12-28",
-  "notes": "自动门禁通过：发布 v2.0.115：直线减速单轮猛冲与新建场次断档修复、爬坡错位补推与双轮欠速斜率沿用、折角顶点/意图遥测及尾停裁切建图",
+  "notes": "自动门禁通过：发布 v2.0.116：全自动底图预训练与轻量索引同步、2D 巡演与双色拼图展示、影子试参诊断及窄道斜向缺扫/稀疏内轮修复",
   "target": "K350LD",
-  "build_id": "5c535e53544e",
+  "build_id": "61fe5d1b3827",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@02ba41d0d4ebaf053ee76574ebf5637f21e69071/firmware/k350_lidar_2.0.115.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@02ba41d0d4ebaf053ee76574ebf5637f21e69071/firmware/k350_lidar_2.0.115.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@02ba41d0d4ebaf053ee76574ebf5637f21e69071/firmware/k350_lidar_2.0.115.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@b6132668c2c6e35569671a6da6fe43f1b38547fb/firmware/k350_lidar_2.0.116.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@b6132668c2c6e35569671a6da6fe43f1b38547fb/firmware/k350_lidar_2.0.116.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@b6132668c2c6e35569671a6da6fe43f1b38547fb/firmware/k350_lidar_2.0.116.bin"
   ]
 }
