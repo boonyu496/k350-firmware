@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.116",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.116.bin",
-  "sha256": "971a53926621bf35851cabe458f32df2aebb96b07acee507a96e191adcf63d4e",
-  "sig": "aafbca7a73546cba7fdd5881a39583a3fd8516aac3e667dc03d74ad3c3e214c82b4f5252d105d890f01cf3972683139be39c3424ea9ad31a358d6a31f9522b88",
-  "size": 2100000,
+  "ver": "2.0.117",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.117.bin",
+  "sha256": "5ea00726b06b442e98b5ef56e3ade259878d544385809a362801aef82a833b11",
+  "sig": "61669ad3b4e6774fb9af43d86031158c7226df319aab8a3df7aab340189ff03d6ca10861a3f076bf29059df232c20687258d1a5db69660a63bf33b08b2bbd4ad",
+  "size": 2102752,
   "date": "2026-12-28",
-  "notes": "自动门禁通过：发布 v2.0.116：全自动底图预训练与轻量索引同步、2D 巡演与双色拼图展示、影子试参诊断及窄道斜向缺扫/稀疏内轮修复",
+  "notes": "自动门禁通过：发布 v2.0.117：斜向低位侧墙投影与防眩定位衔接、Lite-DWA 近墙防抢舵与窄道出口 35 cm/s 恢复、MIX 防眩起步/直退/内轮让渡修复及低位仿真定锚",
   "target": "K350LD",
-  "build_id": "61fe5d1b3827",
+  "build_id": "c533f98f5e57",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@b6132668c2c6e35569671a6da6fe43f1b38547fb/firmware/k350_lidar_2.0.116.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@b6132668c2c6e35569671a6da6fe43f1b38547fb/firmware/k350_lidar_2.0.116.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@b6132668c2c6e35569671a6da6fe43f1b38547fb/firmware/k350_lidar_2.0.116.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@a7ecaa72b07aee6e9a9c046f9ef91a0f700f5916/firmware/k350_lidar_2.0.117.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@a7ecaa72b07aee6e9a9c046f9ef91a0f700f5916/firmware/k350_lidar_2.0.117.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@a7ecaa72b07aee6e9a9c046f9ef91a0f700f5916/firmware/k350_lidar_2.0.117.bin"
   ]
 }
