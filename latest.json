@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.117",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.117.bin",
-  "sha256": "5ea00726b06b442e98b5ef56e3ade259878d544385809a362801aef82a833b11",
-  "sig": "61669ad3b4e6774fb9af43d86031158c7226df319aab8a3df7aab340189ff03d6ca10861a3f076bf29059df232c20687258d1a5db69660a63bf33b08b2bbd4ad",
-  "size": 2102752,
+  "ver": "2.0.118",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.118.bin",
+  "sha256": "f2dbe484c59ebe3ce4691940aed265cfb510fe080b6ca07d0340613cf6fc62fa",
+  "sig": "bdcead3b16ef740b34939335155ce0333c6e636cbd1b11d1fb4f3d698807f356443f2de03b7ab888668bf5b7e137138f489ede0d5594c5a277071b2406a05bcc",
+  "size": 2102560,
   "date": "2026-12-28",
-  "notes": "自动门禁通过：发布 v2.0.117：斜向低位侧墙投影与防眩定位衔接、Lite-DWA 近墙防抢舵与窄道出口 35 cm/s 恢复、MIX 防眩起步/直退/内轮让渡修复及低位仿真定锚",
+  "notes": "自动门禁通过：发布 v2.0.118：修复 1262 过道长等与侧墙震荡、去除 Lite-DWA 贴墙惩罚封顶并提速扫掠，修通云端 shadow 游标推进与跨缺口补传",
   "target": "K350LD",
-  "build_id": "c533f98f5e57",
+  "build_id": "35b1642ff900",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@a7ecaa72b07aee6e9a9c046f9ef91a0f700f5916/firmware/k350_lidar_2.0.117.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@a7ecaa72b07aee6e9a9c046f9ef91a0f700f5916/firmware/k350_lidar_2.0.117.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@a7ecaa72b07aee6e9a9c046f9ef91a0f700f5916/firmware/k350_lidar_2.0.117.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@221e2e5abed23b2bdeef436341f4cf2b648d4012/firmware/k350_lidar_2.0.118.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@221e2e5abed23b2bdeef436341f4cf2b648d4012/firmware/k350_lidar_2.0.118.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@221e2e5abed23b2bdeef436341f4cf2b648d4012/firmware/k350_lidar_2.0.118.bin"
   ]
 }
