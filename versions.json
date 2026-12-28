@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.115",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.115.bin",
+    "sha256": "e119d852d1ea8a50582ffce45b3290b0bcae0e3121ed4ceedd0ba6c62af550de",
+    "sig": "70da6155bd4b899d0943659e56d55ff51b655e9f2b6cd7cb33bfb42f164865cc011331c4d5143f945375e1424de0925d1b961b00114a3ae56e24e37ac3725997",
+    "size": 2098912,
+    "date": "2026-12-28",
+    "notes": "自动门禁通过：发布 v2.0.115：直线减速单轮猛冲与新建场次断档修复、爬坡错位补推与双轮欠速斜率沿用、折角顶点/意图遥测及尾停裁切建图",
+    "target": "K350LD",
+    "build_id": "5c535e53544e",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@02ba41d0d4ebaf053ee76574ebf5637f21e69071/firmware/k350_lidar_2.0.115.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@02ba41d0d4ebaf053ee76574ebf5637f21e69071/firmware/k350_lidar_2.0.115.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@02ba41d0d4ebaf053ee76574ebf5637f21e69071/firmware/k350_lidar_2.0.115.bin"
+    ]
+  },
+  {
     "ver": "2.0.114",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.114.bin",
     "sha256": "628406a6902a75eac0de089726d0092fc0312f6e673bd48471041917946eb4e7",
