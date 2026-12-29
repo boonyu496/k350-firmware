@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.122",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.122.bin",
-  "sha256": "17e7e494265c89d0b24522cb710931cb75a4d5545ef63920dddca749831c07b9",
-  "sig": "e8ee245c2245f7f0f14583ddc9033422878147dec52bfda59d0bd7fb8548816214de4cfa67605889df7e01b5b40d2aba1442751bf1afaee0cd82fb1632127e8b",
-  "size": 2109136,
+  "ver": "2.0.123",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.123.bin",
+  "sha256": "c1940297ca6e4db58008ca66191c6a12c1ab36287321f4ed1ebc0f0a19df4cdd",
+  "sig": "0b719985c0646e5821b958e5ae4eac6136a7f881dd2652285a70b878f880d0217158808f26312128c3f731c66df49168be9c43e4626be0e8bbc1af8633db8442",
+  "size": 2110512,
   "date": "2026-12-29",
-  "notes": "自动门禁通过：发布 v2.0.122：合入 b4afdba（直行横摆余量渐减、单轮脉冲间隙续行、短直带正值护栏接续及 LOW 低位对照，剥离 flankSide）",
+  "notes": "自动门禁通过：发布 v2.0.123：合入 [T1]–[T5]（室外强光/路缘假停修复、阶段 3 门禁受控自动试跑与双端归类报告、开阔地追赶提速、IRAM 激光串口与低速防滑、出门预对准设计）",
   "target": "K350LD",
-  "build_id": "802be7db71a5",
+  "build_id": "43506300cb94",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@8482977f364400c392d0b6368fc1a0eedf292455/firmware/k350_lidar_2.0.122.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@8482977f364400c392d0b6368fc1a0eedf292455/firmware/k350_lidar_2.0.122.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@8482977f364400c392d0b6368fc1a0eedf292455/firmware/k350_lidar_2.0.122.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@280e0ba3bc5cc63d4795825c89ac6c4a7be0acd8/firmware/k350_lidar_2.0.123.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@280e0ba3bc5cc63d4795825c89ac6c4a7be0acd8/firmware/k350_lidar_2.0.123.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@280e0ba3bc5cc63d4795825c89ac6c4a7be0acd8/firmware/k350_lidar_2.0.123.bin"
   ]
 }
