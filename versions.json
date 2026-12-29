@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.121",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.121.bin",
+    "sha256": "c1c4c1561b644dd633d71295de1069d7437a5b6b3dc768d65d30f3bcb6bd7092",
+    "sig": "c218d908769f172f4cc34d6e43c6746d6451fde15db6c1a3d82fbbfe29009d545e5bdb95b8a98be2f0f666b93c4102f92e6e1c7d8cd36adc58f1830d0c05d7aa",
+    "size": 2108512,
+    "date": "2026-12-29",
+    "notes": "自动门禁通过：发布 v2.0.121：合入 6a13426（墙尾直行分离、后距离墙慢行、双模型低速回中降33%、:z1:w:b整批与双槽续传、雷达诊断及被动弯道观测）",
+    "target": "K350LD",
+    "build_id": "3ed5394efeda",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@b12146c083e0dea61cb6ea7dc4b11f4bbc07057e/firmware/k350_lidar_2.0.121.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@b12146c083e0dea61cb6ea7dc4b11f4bbc07057e/firmware/k350_lidar_2.0.121.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@b12146c083e0dea61cb6ea7dc4b11f4bbc07057e/firmware/k350_lidar_2.0.121.bin"
+    ]
+  },
+  {
     "ver": "2.0.120",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.120.bin",
     "sha256": "928437f0683fa7c0969eb00306afab8f831c114e1d535bf7e03af359753d118e",
