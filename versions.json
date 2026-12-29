@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.120",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.120.bin",
+    "sha256": "928437f0683fa7c0969eb00306afab8f831c114e1d535bf7e03af359753d118e",
+    "sig": "dff830867162868a55814bd7f24cf591994b028a9b41387eb624380389373eb8ab3f0156259a6c022bd18af7ab454d7a229e6fce707c3a1b923b75095f1a6db4",
+    "size": 2104176,
+    "date": "2026-12-28",
+    "notes": "v2.0.120 室内过道实测版，调整门口慢爬和强光循线衔接，修复停车补传。持续跟随和整车通过性待实测。",
+    "target": "K350LD",
+    "build_id": "db4d9eb7c641",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@e154adbacd028f759bae5df9ab51fe078a0f3724/firmware/k350_lidar_2.0.120.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@e154adbacd028f759bae5df9ab51fe078a0f3724/firmware/k350_lidar_2.0.120.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@e154adbacd028f759bae5df9ab51fe078a0f3724/firmware/k350_lidar_2.0.120.bin"
+    ]
+  },
+  {
     "ver": "2.0.119",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.119.bin",
     "sha256": "b575d2383d84293502b466c5be9f779a0dab5ba42b4f504be03d9840f526db7a",

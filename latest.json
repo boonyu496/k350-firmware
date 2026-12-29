@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.119",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.119.bin",
-  "sha256": "b575d2383d84293502b466c5be9f779a0dab5ba42b4f504be03d9840f526db7a",
-  "sig": "2a40b285c0c1beb53707b7e01d487ab1d2b66e82f40437419f03acaa966fcc96151e15dacb8ba97a0cb1f5cceaf8af83f8df0eb69a618d0e38cb93698a817567",
-  "size": 2103904,
+  "ver": "2.0.120",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.120.bin",
+  "sha256": "928437f0683fa7c0969eb00306afab8f831c114e1d535bf7e03af359753d118e",
+  "sig": "dff830867162868a55814bd7f24cf591994b028a9b41387eb624380389373eb8ab3f0156259a6c022bd18af7ab454d7a229e6fce707c3a1b923b75095f1a6db4",
+  "size": 2104176,
   "date": "2026-12-28",
-  "notes": "自动门禁通过：发布 v2.0.119：修复 1264 出门口无中段卡死、中心弱跳低位长锁与停车满环覆盖未传行程，更正 trail_rms 角度口径",
+  "notes": "v2.0.120 室内过道实测版，调整门口慢爬和强光循线衔接，修复停车补传。持续跟随和整车通过性待实测。",
   "target": "K350LD",
-  "build_id": "50e4c034a6d6",
+  "build_id": "db4d9eb7c641",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@da7e2c7e1eee18a9991b1677d75bab01baeb1296/firmware/k350_lidar_2.0.119.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@da7e2c7e1eee18a9991b1677d75bab01baeb1296/firmware/k350_lidar_2.0.119.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@da7e2c7e1eee18a9991b1677d75bab01baeb1296/firmware/k350_lidar_2.0.119.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@e154adbacd028f759bae5df9ab51fe078a0f3724/firmware/k350_lidar_2.0.120.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@e154adbacd028f759bae5df9ab51fe078a0f3724/firmware/k350_lidar_2.0.120.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@e154adbacd028f759bae5df9ab51fe078a0f3724/firmware/k350_lidar_2.0.120.bin"
   ]
 }
