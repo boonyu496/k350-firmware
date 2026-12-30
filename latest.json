@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.123",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.123.bin",
-  "sha256": "c1940297ca6e4db58008ca66191c6a12c1ab36287321f4ed1ebc0f0a19df4cdd",
-  "sig": "0b719985c0646e5821b958e5ae4eac6136a7f881dd2652285a70b878f880d0217158808f26312128c3f731c66df49168be9c43e4626be0e8bbc1af8633db8442",
-  "size": 2110512,
-  "date": "2026-12-29",
-  "notes": "自动门禁通过：发布 v2.0.123：合入 [T1]–[T5]（室外强光/路缘假停修复、阶段 3 门禁受控自动试跑与双端归类报告、开阔地追赶提速、IRAM 激光串口与低速防滑、出门预对准设计）",
+  "ver": "2.0.124",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.124.bin",
+  "sha256": "487a9526576d3f310432a29845ac11b44b9a708a65946ad746663393d283cb1c",
+  "sig": "9a0d5e1ed5689a97f3a16a505d96624da4b54856791eb13f41a2a00b4dfd84ea690986eca6d8f0b842e8320c4c0fd510a4edd4009eb360ab9ac8ac3eb257bc8e",
+  "size": 2114176,
+  "date": "2026-12-30",
+  "notes": "自动门禁通过：发布 v2.0.124：合入直退解封、防旧方位误起步与双端失联提示、UWB 丢角换侧恢复循线、循线门柱选侧与滚行差速交付、影子试参看板定稿（实车待落地复测）",
   "target": "K350LD",
-  "build_id": "43506300cb94",
+  "build_id": "d18ac3fdb171",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@280e0ba3bc5cc63d4795825c89ac6c4a7be0acd8/firmware/k350_lidar_2.0.123.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@280e0ba3bc5cc63d4795825c89ac6c4a7be0acd8/firmware/k350_lidar_2.0.123.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@280e0ba3bc5cc63d4795825c89ac6c4a7be0acd8/firmware/k350_lidar_2.0.123.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@3655304d3dc8e21fb81490e1e0b0f3acbc91cbf1/firmware/k350_lidar_2.0.124.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@3655304d3dc8e21fb81490e1e0b0f3acbc91cbf1/firmware/k350_lidar_2.0.124.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@3655304d3dc8e21fb81490e1e0b0f3acbc91cbf1/firmware/k350_lidar_2.0.124.bin"
   ]
 }
