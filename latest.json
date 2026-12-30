@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.125",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.125.bin",
-  "sha256": "3fc20d2503f812218df6d5f68029bf5e859f26f8834d0da39f668d38a9ce6684",
-  "sig": "9adae69eee490af618d0ffd643d2cbeea49ec259d1b48e36758aac8eee7bb05e838a283119ba4e58b9400e43b470be07b01732f1cf7a3edff84300820c7150e2",
-  "size": 2114368,
+  "ver": "2.0.126",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.126.bin",
+  "sha256": "af7454815d844b7d70165bc21a36a334d5ec9452449bd61950482905f4329f66",
+  "sig": "3d7870534d85bff505f3808f05e5484ebf7e8a8a6d5b5ca9a7a7ed4231719e31612bbcbf32881601ec5a84eaf2dcc899f162435bbd1e554903bc7264b26e9761",
+  "size": 2115904,
   "date": "2026-12-30",
-  "notes": "自动门禁通过：发布 v2.0.125：合入 8a6fd8c（雷达同圈整龄衔接实测稀疏通道与低位远距回波，保留制动与近障保护，实车待落地复测）",
+  "notes": "自动门禁通过：发布 v2.0.126：合入 W1–W5 集成候选 d899934（ToF 17字节复用与32位雷达插值、低位重试与直轨交接、探行带载与平滑限幅、激光投影复用与浅弧重验、循线无脉冲单槽捕获，实车待落地复测）",
   "target": "K350LD",
-  "build_id": "118fd64a111c",
+  "build_id": "66521a4d334e",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@555cd3ea630f200fb54e26721d94a5ecd856cd3e/firmware/k350_lidar_2.0.125.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@555cd3ea630f200fb54e26721d94a5ecd856cd3e/firmware/k350_lidar_2.0.125.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@555cd3ea630f200fb54e26721d94a5ecd856cd3e/firmware/k350_lidar_2.0.125.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@3051a714232ecafd03b2fbd41aea64320c69200f/firmware/k350_lidar_2.0.126.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@3051a714232ecafd03b2fbd41aea64320c69200f/firmware/k350_lidar_2.0.126.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@3051a714232ecafd03b2fbd41aea64320c69200f/firmware/k350_lidar_2.0.126.bin"
   ]
 }
