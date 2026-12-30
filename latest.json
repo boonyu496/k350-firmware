@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.126",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.126.bin",
-  "sha256": "af7454815d844b7d70165bc21a36a334d5ec9452449bd61950482905f4329f66",
-  "sig": "3d7870534d85bff505f3808f05e5484ebf7e8a8a6d5b5ca9a7a7ed4231719e31612bbcbf32881601ec5a84eaf2dcc899f162435bbd1e554903bc7264b26e9761",
-  "size": 2115904,
+  "ver": "2.0.127",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.127.bin",
+  "sha256": "0ad835865f6ece28609348d636b5d786d8ddc1fe5bdca89465b0e57d16f5c61c",
+  "sig": "59332b70f5bf4146d682b6a7c9f706550364378d00825a9ae595b9735f7e27796e502cd51c425498ebb3684aa7b4a753801930c66254876122c1f9d55802d832",
+  "size": 2116512,
   "date": "2026-12-30",
-  "notes": "自动门禁通过：发布 v2.0.126：合入 W1–W5 集成候选 d899934（ToF 17字节复用与32位雷达插值、低位重试与直轨交接、探行带载与平滑限幅、激光投影复用与浅弧重验、循线无脉冲单槽捕获，实车待落地复测）",
+  "notes": "自动门禁通过：发布 v2.0.127：合入 R1–R4 集成候选 184eac3（同向贴柱浅绕与后距衔接、远相位限距直行与远柱核验、成对起步差速收敛与直退缓升、AISLE 后距标志与黑匣子加速缩档，实车待落地复测）",
   "target": "K350LD",
-  "build_id": "66521a4d334e",
+  "build_id": "f7e1ae2fb3a3",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@3051a714232ecafd03b2fbd41aea64320c69200f/firmware/k350_lidar_2.0.126.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@3051a714232ecafd03b2fbd41aea64320c69200f/firmware/k350_lidar_2.0.126.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@3051a714232ecafd03b2fbd41aea64320c69200f/firmware/k350_lidar_2.0.126.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@c4b968bd0dbafbe20c70dbda67464ab9823f91eb/firmware/k350_lidar_2.0.127.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@c4b968bd0dbafbe20c70dbda67464ab9823f91eb/firmware/k350_lidar_2.0.127.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@c4b968bd0dbafbe20c70dbda67464ab9823f91eb/firmware/k350_lidar_2.0.127.bin"
   ]
 }
