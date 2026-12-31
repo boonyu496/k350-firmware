@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.128",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.128.bin",
+    "sha256": "ec0e729112fee0cbf0174ad1a8a1520d551e7eba5419d02a733cc826ea4e62be",
+    "sig": "501e159bab8c6bb2e342cca78121e3ac2e27dccf65694b525d323989498eb7d7c3589f54dda9b71a075b50339d1ddfea9dde39db0acfa90eba06b9cb5dcf9a48",
+    "size": 2121264,
+    "date": "2026-12-31",
+    "notes": "发布 v2.0.128：修复过期弯点收舵预制动恢复户外直行，合入 W1/W3/S2/S3-W4/S5 与第 31-35 轮沿墙直爬、循线里程统一及遥测停因修正，实车待落地复测",
+    "target": "K350LD",
+    "build_id": "dfbca64713a3",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@cfaf242ff43e987cc78b2e3841d359326e5f2d20/firmware/k350_lidar_2.0.128.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@cfaf242ff43e987cc78b2e3841d359326e5f2d20/firmware/k350_lidar_2.0.128.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@cfaf242ff43e987cc78b2e3841d359326e5f2d20/firmware/k350_lidar_2.0.128.bin"
+    ]
+  },
+  {
     "ver": "2.0.127",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.127.bin",
     "sha256": "0ad835865f6ece28609348d636b5d786d8ddc1fe5bdca89465b0e57d16f5c61c",
