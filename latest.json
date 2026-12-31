@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.129",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.129.bin",
-  "sha256": "ac77e3ebe67d06af10c1d3484ed65543e36cca4980b2632f80b6b192dbcffb75",
-  "sig": "611f69b061e737dbffdc397f73feada81b1f33819f5080762b0bcf6655a4ad9259d2fefca0379609143713721cf3b68f87e7db294a805a72e3795f23046c911a",
-  "size": 2121648,
+  "ver": "2.0.130",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.130.bin",
+  "sha256": "b6378dce4b0ea72c2f034d04c4e78e078a86e2b7e44ac0048d5ee52bae94269b",
+  "sig": "1d3feee64bf815178721a7fc82694096c79f0a701108de6c47333526a8fac8c56355b3665103aa989b9bc395323fc9469eba327f5f861d2136757ea1e4f3a471",
+  "size": 2122416,
   "date": "2026-12-31",
-  "notes": "自动门禁通过：发布 v2.0.129：合入 2792036（单侧宽路与滚动巡航穿透提速、消除巡航断驱、补齐 bid=1284 实车验证套件，Owner 授权阶段实车验证）",
+  "notes": "自动门禁通过：发布 v2.0.130：合入 53e58ea（Stage 0 回放校准、WP-1 室外拒出门清零、WP-2 绕障倒车恢复与消除单侧空旷零转向扎墙）",
   "target": "K350LD",
-  "build_id": "3d5270d5ec2b",
+  "build_id": "7d5fd4121497",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@f1f18d6d6d731875596e87cadc1c1903fef0134e/firmware/k350_lidar_2.0.129.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@f1f18d6d6d731875596e87cadc1c1903fef0134e/firmware/k350_lidar_2.0.129.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@f1f18d6d6d731875596e87cadc1c1903fef0134e/firmware/k350_lidar_2.0.129.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@b4684ff6e94acb400ae11ac6776aceb1752bffd8/firmware/k350_lidar_2.0.130.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@b4684ff6e94acb400ae11ac6776aceb1752bffd8/firmware/k350_lidar_2.0.130.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@b4684ff6e94acb400ae11ac6776aceb1752bffd8/firmware/k350_lidar_2.0.130.bin"
   ]
 }
