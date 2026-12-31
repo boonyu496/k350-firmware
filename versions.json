@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.131",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.131.bin",
+    "sha256": "0662119722678dee83c85f6a3fd1d36e2265d6dcad9a33bf0f39a17ae65b8fd2",
+    "sig": "4f5361acde94cd5b768c32f7fe2ef5a578fa7681d4cccfa07d92d0c00af174fa9e7179a2d8deb8733b1f2dbd5a6aa6f7b082aa41ac15b9d56233b83f2ae46515",
+    "size": 2122736,
+    "date": "2026-12-31",
+    "notes": "自动门禁通过：发布 v2.0.131：合入 61ac385（WP-2B P0-1 清除 rs=4 低位锁死、P0-2 倒车静止破冰突破 1383 us 与毛刺退费、P0-3 门口首沿外轮保力与拒反拉选边）",
+    "target": "K350LD",
+    "build_id": "76076990106d",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@ebf7ea11f602e90e77c4895226536ff335056ebc/firmware/k350_lidar_2.0.131.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@ebf7ea11f602e90e77c4895226536ff335056ebc/firmware/k350_lidar_2.0.131.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@ebf7ea11f602e90e77c4895226536ff335056ebc/firmware/k350_lidar_2.0.131.bin"
+    ]
+  },
+  {
     "ver": "2.0.130",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.130.bin",
     "sha256": "b6378dce4b0ea72c2f034d04c4e78e078a86e2b7e44ac0048d5ee52bae94269b",
