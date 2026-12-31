@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.129",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.129.bin",
+    "sha256": "ac77e3ebe67d06af10c1d3484ed65543e36cca4980b2632f80b6b192dbcffb75",
+    "sig": "611f69b061e737dbffdc397f73feada81b1f33819f5080762b0bcf6655a4ad9259d2fefca0379609143713721cf3b68f87e7db294a805a72e3795f23046c911a",
+    "size": 2121648,
+    "date": "2026-12-31",
+    "notes": "自动门禁通过：发布 v2.0.129：合入 2792036（单侧宽路与滚动巡航穿透提速、消除巡航断驱、补齐 bid=1284 实车验证套件，Owner 授权阶段实车验证）",
+    "target": "K350LD",
+    "build_id": "3d5270d5ec2b",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@f1f18d6d6d731875596e87cadc1c1903fef0134e/firmware/k350_lidar_2.0.129.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@f1f18d6d6d731875596e87cadc1c1903fef0134e/firmware/k350_lidar_2.0.129.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@f1f18d6d6d731875596e87cadc1c1903fef0134e/firmware/k350_lidar_2.0.129.bin"
+    ]
+  },
+  {
     "ver": "2.0.128",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.128.bin",
     "sha256": "ec0e729112fee0cbf0174ad1a8a1520d551e7eba5419d02a733cc826ea4e62be",
