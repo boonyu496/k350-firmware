@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.131",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.131.bin",
-  "sha256": "0662119722678dee83c85f6a3fd1d36e2265d6dcad9a33bf0f39a17ae65b8fd2",
-  "sig": "4f5361acde94cd5b768c32f7fe2ef5a578fa7681d4cccfa07d92d0c00af174fa9e7179a2d8deb8733b1f2dbd5a6aa6f7b082aa41ac15b9d56233b83f2ae46515",
-  "size": 2122736,
-  "date": "2026-12-31",
-  "notes": "自动门禁通过：发布 v2.0.131：合入 61ac385（WP-2B P0-1 清除 rs=4 低位锁死、P0-2 倒车静止破冰突破 1383 us 与毛刺退费、P0-3 门口首沿外轮保力与拒反拉选边）",
+  "ver": "2.0.132",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.132.bin",
+  "sha256": "0abff8d55d93e597a53671d112e4ce427faa1a295c0eb79c32c0f921806d83ca",
+  "sig": "a666b9b3bd635db44cbda7293dd72c8fb858ff1cc7b8cc4fb22d882e6b2d5b5347719ab4d12ae7a3376f72cbad120894fc68f88731f85e66f332c3f740fe8f74",
+  "size": 2124112,
+  "date": "2027-01-01",
+  "notes": "自动门禁通过：发布 v2.0.132：合入 9028326（R1 遥控松手零帧可靠回落 HTTP 与四段状态回显、R2 手动直退侧近障陀螺误拦修复、R3 原事件链脱敏 JOY 诊断记录）",
   "target": "K350LD",
-  "build_id": "76076990106d",
+  "build_id": "b6caa2411985",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@ebf7ea11f602e90e77c4895226536ff335056ebc/firmware/k350_lidar_2.0.131.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@ebf7ea11f602e90e77c4895226536ff335056ebc/firmware/k350_lidar_2.0.131.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@ebf7ea11f602e90e77c4895226536ff335056ebc/firmware/k350_lidar_2.0.131.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@8288164f44536076bfc089d61050063361ecbf2d/firmware/k350_lidar_2.0.132.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@8288164f44536076bfc089d61050063361ecbf2d/firmware/k350_lidar_2.0.132.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@8288164f44536076bfc089d61050063361ecbf2d/firmware/k350_lidar_2.0.132.bin"
   ]
 }
