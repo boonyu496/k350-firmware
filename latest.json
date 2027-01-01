@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.133",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.133.bin",
-  "sha256": "c12e93a9a274f879cca7f60ab4a713c673ec7a7a16e656388c6fedca02bbb04a",
-  "sig": "249f882ff670738bfc930163821efc3bf71da47e4ce1dbd4f82713e14474c876bdda0f7f8ebfe892fb60751462ccabe7ca54f472a4208aaab0adee370677a76c",
-  "size": 2126752,
+  "ver": "2.0.134",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.134.bin",
+  "sha256": "9f21390f54fe74bee8e4fdc08ec574e1487caecf3de068f97980dc7b2b5d581d",
+  "sig": "fbc56fe6a1ce9f5422cdfdc2bd0ae7f7e6b5b1b9d771b82d5b4db0a1da5238edaf045b99578336dcf3d6633bcab560887460d4847a7802a4361f7eb26bc52e03",
+  "size": 2117856,
   "date": "2027-01-01",
-  "notes": "自动门禁通过：test: reset TRAIL_SRC static guard via idle tick before transition check",
+  "notes": "自动门禁通过：发布 v2.0.134：合入 R1–R3 核心三文件纯结构拆解（navigation / k350_drive / lidar_ranges，零逻辑改动，供板端实测验收）",
   "target": "K350LD",
-  "build_id": "2d90ae439f5f",
+  "build_id": "744fc84fa7e4",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@f94339d94ccc181f216baea2e1021249ffffc269/firmware/k350_lidar_2.0.133.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@f94339d94ccc181f216baea2e1021249ffffc269/firmware/k350_lidar_2.0.133.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@f94339d94ccc181f216baea2e1021249ffffc269/firmware/k350_lidar_2.0.133.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@466fa7293b086df716bfea36c6b72c3422aa3b05/firmware/k350_lidar_2.0.134.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@466fa7293b086df716bfea36c6b72c3422aa3b05/firmware/k350_lidar_2.0.134.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@466fa7293b086df716bfea36c6b72c3422aa3b05/firmware/k350_lidar_2.0.134.bin"
   ]
 }
