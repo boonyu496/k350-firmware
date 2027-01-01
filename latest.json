@@ -1,16 +1,16 @@
 {
-  "ver": "2.0.132",
-  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.132.bin",
-  "sha256": "0abff8d55d93e597a53671d112e4ce427faa1a295c0eb79c32c0f921806d83ca",
-  "sig": "a666b9b3bd635db44cbda7293dd72c8fb858ff1cc7b8cc4fb22d882e6b2d5b5347719ab4d12ae7a3376f72cbad120894fc68f88731f85e66f332c3f740fe8f74",
-  "size": 2124112,
+  "ver": "2.0.133",
+  "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.133.bin",
+  "sha256": "c12e93a9a274f879cca7f60ab4a713c673ec7a7a16e656388c6fedca02bbb04a",
+  "sig": "249f882ff670738bfc930163821efc3bf71da47e4ce1dbd4f82713e14474c876bdda0f7f8ebfe892fb60751462ccabe7ca54f472a4208aaab0adee370677a76c",
+  "size": 2126752,
   "date": "2027-01-01",
-  "notes": "自动门禁通过：发布 v2.0.132：合入 9028326（R1 遥控松手零帧可靠回落 HTTP 与四段状态回显、R2 手动直退侧近障陀螺误拦修复、R3 原事件链脱敏 JOY 诊断记录）",
+  "notes": "自动门禁通过：test: reset TRAIL_SRC static guard via idle tick before transition check",
   "target": "K350LD",
-  "build_id": "b6caa2411985",
+  "build_id": "2d90ae439f5f",
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@8288164f44536076bfc089d61050063361ecbf2d/firmware/k350_lidar_2.0.132.bin",
-    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@8288164f44536076bfc089d61050063361ecbf2d/firmware/k350_lidar_2.0.132.bin",
-    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@8288164f44536076bfc089d61050063361ecbf2d/firmware/k350_lidar_2.0.132.bin"
+    "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@f94339d94ccc181f216baea2e1021249ffffc269/firmware/k350_lidar_2.0.133.bin",
+    "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@f94339d94ccc181f216baea2e1021249ffffc269/firmware/k350_lidar_2.0.133.bin",
+    "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@f94339d94ccc181f216baea2e1021249ffffc269/firmware/k350_lidar_2.0.133.bin"
   ]
 }

@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.133",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.133.bin",
+    "sha256": "c12e93a9a274f879cca7f60ab4a713c673ec7a7a16e656388c6fedca02bbb04a",
+    "sig": "249f882ff670738bfc930163821efc3bf71da47e4ce1dbd4f82713e14474c876bdda0f7f8ebfe892fb60751462ccabe7ca54f472a4208aaab0adee370677a76c",
+    "size": 2126752,
+    "date": "2027-01-01",
+    "notes": "自动门禁通过：test: reset TRAIL_SRC static guard via idle tick before transition check",
+    "target": "K350LD",
+    "build_id": "2d90ae439f5f",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@f94339d94ccc181f216baea2e1021249ffffc269/firmware/k350_lidar_2.0.133.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@f94339d94ccc181f216baea2e1021249ffffc269/firmware/k350_lidar_2.0.133.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@f94339d94ccc181f216baea2e1021249ffffc269/firmware/k350_lidar_2.0.133.bin"
+    ]
+  },
+  {
     "ver": "2.0.132",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.132.bin",
     "sha256": "0abff8d55d93e597a53671d112e4ce427faa1a295c0eb79c32c0f921806d83ca",
