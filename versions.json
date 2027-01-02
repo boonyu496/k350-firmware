@@ -1,5 +1,21 @@
 [
   {
+    "ver": "2.0.135",
+    "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.135.bin",
+    "sha256": "de476f9c84c0d46d4fafcb78450529387c6832a0daa220dc9f6daa215a226a7a",
+    "sig": "06a3a6eecaa31484dcc9d9df07160be1cc5fe222054172df6b2e8c93e7637415d4a88eca0b492dd8779fccfed1b36907b9fa94a55878edc7b3a46bc2ecbee67c",
+    "size": 2118448,
+    "date": "2027-01-02",
+    "notes": "自动门禁通过：chore: bump version to v2.0.135 for HOLD>=ARM drive release",
+    "target": "K350LD",
+    "build_id": "bdb0dedaadaf",
+    "mirrors": [
+      "https://fastly.jsdelivr.net/gh/boonyu496/k350-firmware@2945efcaea91d09c4f65d41bc6c6781d71a7ba53/firmware/k350_lidar_2.0.135.bin",
+      "https://cdn.jsdelivr.net/gh/boonyu496/k350-firmware@2945efcaea91d09c4f65d41bc6c6781d71a7ba53/firmware/k350_lidar_2.0.135.bin",
+      "https://gcore.jsdelivr.net/gh/boonyu496/k350-firmware@2945efcaea91d09c4f65d41bc6c6781d71a7ba53/firmware/k350_lidar_2.0.135.bin"
+    ]
+  },
+  {
     "ver": "2.0.134",
     "url": "https://raw.githubusercontent.com/boonyu496/k350-firmware/follow-k350-lidar/firmware/k350_lidar_2.0.134.bin",
     "sha256": "9f21390f54fe74bee8e4fdc08ec574e1487caecf3de068f97980dc7b2b5d581d",
